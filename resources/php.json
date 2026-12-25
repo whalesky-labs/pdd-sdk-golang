@@ -1,0 +1,1189 @@
+{
+  "apis": {
+    "pdd.cloud.print": [
+      23,
+      "云打印"
+    ],
+    "pdd.cloud.print.task.query": [
+      23,
+      "云打印任务查询"
+    ],
+    "pdd.cloud.print.verify.code": [
+      23,
+      "云打印验证码"
+    ],
+    "pdd.cloud.printer.bind": [
+      23,
+      "云打印机绑定"
+    ],
+    "pdd.cloud.printer.setting": [
+      23,
+      "云打印机设置"
+    ],
+    "pdd.cloud.printer.status.query": [
+      23,
+      "云打印机状态查询"
+    ],
+    "pdd.cloudprint.customares.get": [
+      23,
+      "获取商家的自定义区模板信息"
+    ],
+    "pdd.cloudprint.stdtemplates.get": [
+      23,
+      "获取所有标准电子面单模板"
+    ],
+    "pdd.conso.waybill.intercept.apply": [
+      3,
+      "偏远集运快递拦截请求下发"
+    ],
+    "pdd.cross.cabinet.recycle.order": [
+      3,
+      "快递柜包裹回收订单"
+    ],
+    "pdd.cross.pack.store.operate.notification": [
+      3,
+      "港澳便利店站点包裹操作通知接口"
+    ],
+    "pdd.customs.send.goods.record": [
+      48,
+      "海淘服务商上传商品备案信息"
+    ],
+    "pdd.ddk.all.order.list.increment.get": [
+      13,
+      "查询所有授权的多多客订单"
+    ],
+    "pdd.ddk.cashgift.create": [
+      12,
+      "创建多多礼金"
+    ],
+    "pdd.ddk.cashgift.data.query": [
+      12,
+      "查询多多礼金效果数据"
+    ],
+    "pdd.ddk.cashgift.status.update": [
+      12,
+      "多多礼金状态更新"
+    ],
+    "pdd.ddk.cms.prom.url.generate": [
+      12,
+      "生成商城-频道推广链接"
+    ],
+    "pdd.ddk.goods.detail": [
+      12,
+      "多多进宝商品详情查询"
+    ],
+    "pdd.ddk.goods.pid.generate": [
+      12,
+      "创建多多进宝推广位"
+    ],
+    "pdd.ddk.goods.pid.query": [
+      12,
+      "查询已经生成的推广位信息"
+    ],
+    "pdd.ddk.goods.promotion.right.auth": [
+      12,
+      "多多进宝信息流渠道备案授权素材上传接口"
+    ],
+    "pdd.ddk.goods.promotion.url.generate": [
+      12,
+      "多多进宝推广链接生成"
+    ],
+    "pdd.ddk.goods.recommend.get": [
+      12,
+      "多多进宝商品推荐API"
+    ],
+    "pdd.ddk.goods.search": [
+      12,
+      "多多进宝商品查询"
+    ],
+    "pdd.ddk.goods.zs.unit.url.gen": [
+      12,
+      "多多进宝转链接口"
+    ],
+    "pdd.ddk.member.authority.query": [
+      12,
+      "查询是否绑定备案"
+    ],
+    "pdd.ddk.oauth.cashgift.create": [
+      13,
+      "创建多多礼金"
+    ],
+    "pdd.ddk.oauth.cashgift.status.update": [
+      13,
+      "多多礼金状态更新"
+    ],
+    "pdd.ddk.oauth.cms.prom.url.generate": [
+      13,
+      "生成商城推广链接接口"
+    ],
+    "pdd.ddk.oauth.goods.detail": [
+      13,
+      "多多进宝商品详情查询"
+    ],
+    "pdd.ddk.oauth.goods.pid.generate": [
+      13,
+      "多多进宝推广位创建接口"
+    ],
+    "pdd.ddk.oauth.goods.pid.query": [
+      13,
+      "多多客已生成推广位信息查询"
+    ],
+    "pdd.ddk.oauth.goods.prom.url.generate": [
+      13,
+      "生成多多进宝推广链接"
+    ],
+    "pdd.ddk.oauth.goods.recommend.get": [
+      13,
+      "运营频道商品查询API"
+    ],
+    "pdd.ddk.oauth.goods.search": [
+      13,
+      "多多进宝商品查询"
+    ],
+    "pdd.ddk.oauth.goods.zs.unit.url.gen": [
+      13,
+      "多多进宝转链接口"
+    ],
+    "pdd.ddk.oauth.member.authority.query": [
+      13,
+      "查询是否绑定备案"
+    ],
+    "pdd.ddk.oauth.order.detail.get": [
+      13,
+      "获取订单详情"
+    ],
+    "pdd.ddk.oauth.order.list.increment.get": [
+      13,
+      "按照更新时间段增量同步推广订单信息"
+    ],
+    "pdd.ddk.oauth.pid.mediaid.bind": [
+      13,
+      "批量绑定推广位的媒体id"
+    ],
+    "pdd.ddk.oauth.resource.url.gen": [
+      13,
+      "拼多多主站频道推广接口"
+    ],
+    "pdd.ddk.oauth.rp.prom.url.generate": [
+      13,
+      "生成营销工具推广链接"
+    ],
+    "pdd.ddk.oauth.weapp.qrcode.url.gen": [
+      13,
+      "多多客工具生成单品推广小程序二维码"
+    ],
+    "pdd.ddk.order.detail.get": [
+      12,
+      "查询订单详情"
+    ],
+    "pdd.ddk.order.list.increment.get": [
+      12,
+      "最后更新时间段增量同步推广订单信息"
+    ],
+    "pdd.ddk.order.list.range.get": [
+      12,
+      "用时间段查询推广订单接口"
+    ],
+    "pdd.ddk.pid.mediaid.bind": [
+      12,
+      "批量绑定推广位的媒体id"
+    ],
+    "pdd.ddk.promotion.goods.query": [
+      12,
+      "多多进宝信息流投放商品报备进度查询"
+    ],
+    "pdd.ddk.report.img.upload": [
+      12,
+      "多多客信息流投放备案图片上传接口"
+    ],
+    "pdd.ddk.report.video.upload": [
+      12,
+      "多多客信息流投放备案视频上传接口"
+    ],
+    "pdd.ddk.report.video.upload.part": [
+      12,
+      "多多客信息流投放备案视频上传分片上传接口"
+    ],
+    "pdd.ddk.report.video.upload.part.complete": [
+      12,
+      "多多客信息流投放备案视频上传分片完成接口"
+    ],
+    "pdd.ddk.report.video.upload.part.init": [
+      12,
+      "多多客信息流投放备案视频上传分片初始化接口"
+    ],
+    "pdd.ddk.resource.url.gen": [
+      12,
+      "生成多多进宝频道推广"
+    ],
+    "pdd.ddk.rp.prom.url.generate": [
+      12,
+      "生成营销工具推广链接"
+    ],
+    "pdd.ddk.statistics.data.query": [
+      12,
+      "多多进宝数据统计查询接口"
+    ],
+    "pdd.ddk.tmc.activity.list": [
+      12,
+      "千万神券活动数据列表"
+    ],
+    "pdd.ddk.url.short.parse": [
+      12,
+      "多多进宝推广短链解析"
+    ],
+    "pdd.ddk.weapp.qrcode.url.gen": [
+      12,
+      "多多客生成单品推广小程序二维码url"
+    ],
+    "pdd.delete.draft.commit": [
+      5,
+      "删除草稿接口"
+    ],
+    "pdd.delete.goods.commit": [
+      5,
+      "删除商品接口"
+    ],
+    "pdd.delivery.receipt.image.upload": [
+      3,
+      "发货底单图片上传"
+    ],
+    "pdd.einvoice.info.query": [
+      17,
+      "自动开票发票查询"
+    ],
+    "pdd.erp.order.list.get": [
+      64,
+      "订单列表查询接口"
+    ],
+    "pdd.erp.order.sync": [
+      1,
+      "erp打单信息同步"
+    ],
+    "pdd.erp.oub.list.get": [
+      64,
+      "出库单列表查询接口"
+    ],
+    "pdd.erp.refund.list.get": [
+      64,
+      "售后列表查询接口"
+    ],
+    "pdd.express.add.depot": [
+      21,
+      "增加仓库"
+    ],
+    "pdd.express.change.depot.info": [
+      21,
+      "修改仓库信息"
+    ],
+    "pdd.express.depot.info.get": [
+      21,
+      "仓库详细信息"
+    ],
+    "pdd.express.depot.list.get": [
+      21,
+      "仓库列表"
+    ],
+    "pdd.express.search.depot": [
+      21,
+      "根据仓库名称和仓库编码查询仓库"
+    ],
+    "pdd.fds.order.get": [
+      43,
+      "订单详情"
+    ],
+    "pdd.fds.order.list.get": [
+      43,
+      "根据更新时间查询订单列表"
+    ],
+    "pdd.fds.role.get": [
+      43,
+      "查询店铺身份"
+    ],
+    "pdd.fds.waybill.cancel": [
+      43,
+      "电子面单取消回传"
+    ],
+    "pdd.fds.waybill.get": [
+      43,
+      "电子面单取号"
+    ],
+    "pdd.fds.waybill.return": [
+      43,
+      "电子面单回传"
+    ],
+    "pdd.fds.waybill.return.slave": [
+      43,
+      "电子面单回传额外运单号"
+    ],
+    "pdd.finance.balance.daily.bill.url.get": [
+      24,
+      "商家货款日账单下载链接查询接口"
+    ],
+    "pdd.goods.add": [
+      5,
+      "商品新增接口"
+    ],
+    "pdd.goods.authorization.cats": [
+      5,
+      "获取当前授权商家可发布的商品类目信息"
+    ],
+    "pdd.goods.cat.rule.get": [
+      5,
+      "类目商品发布规则查询接口"
+    ],
+    "pdd.goods.cat.template.get": [
+      5,
+      "获取商品类目属性(已废弃)"
+    ],
+    "pdd.goods.cats.get": [
+      5,
+      "商品标准类目接口"
+    ],
+    "pdd.goods.child.sku.edit": [
+      5,
+      "日历库存子SKU新增及编辑接口"
+    ],
+    "pdd.goods.commit.detail.get": [
+      5,
+      "获取商品提交的商品详情"
+    ],
+    "pdd.goods.commit.list.get": [
+      5,
+      "草稿列表接口"
+    ],
+    "pdd.goods.commit.status.get": [
+      5,
+      "草稿状态查询接口"
+    ],
+    "pdd.goods.country.get": [
+      5,
+      "商品地区/国家接口"
+    ],
+    "pdd.goods.cps.mall.unit.change": [
+      5,
+      "修改全店推广API"
+    ],
+    "pdd.goods.cps.mall.unit.query": [
+      5,
+      "查询全店推广API"
+    ],
+    "pdd.goods.cps.unit.change": [
+      5,
+      "修改商品推广API"
+    ],
+    "pdd.goods.cps.unit.create": [
+      5,
+      "设置单品推广API"
+    ],
+    "pdd.goods.cps.unit.delete": [
+      5,
+      "删除单品计划接口"
+    ],
+    "pdd.goods.cps.unit.query": [
+      5,
+      "查询商品推广API"
+    ],
+    "pdd.goods.detail.get": [
+      5,
+      "商品明细"
+    ],
+    "pdd.goods.edit.goods.commit": [
+      5,
+      "新增或编辑草稿接口"
+    ],
+    "pdd.goods.file.info.get": [
+      5,
+      "文件详情查询"
+    ],
+    "pdd.goods.filespace.image.upload": [
+      5,
+      "图片上传到图片空间"
+    ],
+    "pdd.goods.get.relation": [
+      5,
+      "商品映射查询接口"
+    ],
+    "pdd.goods.image.upload": [
+      5,
+      "商品图片上传接口"
+    ],
+    "pdd.goods.img.upload": [
+      5,
+      "商品图片上传接口"
+    ],
+    "pdd.goods.information.get": [
+      5,
+      "商品详情接口"
+    ],
+    "pdd.goods.information.update": [
+      5,
+      "商品编辑"
+    ],
+    "pdd.goods.latest.commit.status.get": [
+      5,
+      "批量goodsId查询最新的审核状态"
+    ],
+    "pdd.goods.list.get": [
+      5,
+      "商品列表接口"
+    ],
+    "pdd.goods.logistics.ser.template.detail": [
+      5,
+      "商品送装服务模版详情"
+    ],
+    "pdd.goods.logistics.ser.template.list": [
+      5,
+      "商品送装服务模版列表"
+    ],
+    "pdd.goods.logistics.template.create": [
+      5,
+      "创建商品物流模版"
+    ],
+    "pdd.goods.logistics.template.get": [
+      5,
+      "商品运费模版接口"
+    ],
+    "pdd.goods.material.create": [
+      5,
+      "商品素材创建接口"
+    ],
+    "pdd.goods.material.delete": [
+      5,
+      "商品素材删除接口"
+    ],
+    "pdd.goods.material.query": [
+      5,
+      "商品素材列表查询"
+    ],
+    "pdd.goods.opt.get": [
+      5,
+      "查询商品标签列表"
+    ],
+    "pdd.goods.outer.cat.mapping.get": [
+      5,
+      "类目预测接口"
+    ],
+    "pdd.goods.price.check": [
+      5,
+      "商品价格核实"
+    ],
+    "pdd.goods.quantity.update": [
+      5,
+      "商品库存更新接口"
+    ],
+    "pdd.goods.sale.status.set": [
+      5,
+      "商品上架状态设置"
+    ],
+    "pdd.goods.sizespec.class.get": [
+      5,
+      "尺码表分类查询"
+    ],
+    "pdd.goods.sizespec.meta.get": [
+      5,
+      "尺码组和尺码参数查询"
+    ],
+    "pdd.goods.sizespec.templates.get": [
+      5,
+      "自定义尺码表模版列表"
+    ],
+    "pdd.goods.sku.price.update": [
+      5,
+      "修改商品sku价格"
+    ],
+    "pdd.goods.skus.get": [
+      5,
+      "根据skuId查询sku详情"
+    ],
+    "pdd.goods.sn.img.upload": [
+      5,
+      "商品sn/imei图片上传"
+    ],
+    "pdd.goods.spec.get": [
+      5,
+      "商品属性类目接口"
+    ],
+    "pdd.goods.spec.id.get": [
+      5,
+      "生成商家自定义的规格"
+    ],
+    "pdd.goods.spu.get": [
+      5,
+      "标品详情接口"
+    ],
+    "pdd.goods.spu.search": [
+      5,
+      "标品搜索接口"
+    ],
+    "pdd.goods.submit.goods.commit": [
+      5,
+      "编辑并提交草稿接口"
+    ],
+    "pdd.goods.template.property.value.search": [
+      5,
+      "模板属性值搜索接口"
+    ],
+    "pdd.goods.video.upload": [
+      5,
+      "商品视频上传接口"
+    ],
+    "pdd.gooods.sku.measurement.list": [
+      5,
+      "商品sku计量单位枚举"
+    ],
+    "pdd.invoice.application.query": [
+      17,
+      "开票申请单查询"
+    ],
+    "pdd.invoice.detail.invalid": [
+      17,
+      "订单发票冲红"
+    ],
+    "pdd.invoice.detail.upload": [
+      17,
+      "开票结果回传"
+    ],
+    "pdd.live.img.mall.upload": [
+      57,
+      "多多视频商家上传图片接口"
+    ],
+    "pdd.live.video.mall.create": [
+      57,
+      "多多视频商家发布视频"
+    ],
+    "pdd.live.video.mall.querymallvideoauditstatus": [
+      57,
+      "查询商家视频的审核状态"
+    ],
+    "pdd.live.video.mall.upload.part": [
+      57,
+      "多多视频商家上传视频分片上传接口"
+    ],
+    "pdd.live.video.mall.upload.part.complete": [
+      57,
+      "多多视频商家上传视频分片完成接口"
+    ],
+    "pdd.live.video.mall.upload.part.init": [
+      57,
+      "多多视频商家上传视频分片初始化接口"
+    ],
+    "pdd.logistics.address.get": [
+      3,
+      "获取拼多多标准地址库"
+    ],
+    "pdd.logistics.available.company.recommend": [
+      3,
+      "获取可发货快递接口"
+    ],
+    "pdd.logistics.companies.get": [
+      3,
+      "快递公司查看接口"
+    ],
+    "pdd.logistics.isv.trace.notify.sub": [
+      3,
+      "ISV物流轨迹推送消息订阅接口"
+    ],
+    "pdd.logistics.online.send": [
+      3,
+      "订单发货通知接口"
+    ],
+    "pdd.logistics.onlinedelivery.courier.query": [
+      65,
+      "查询可选快递公司"
+    ],
+    "pdd.logistics.onlinedelivery.payment.status": [
+      65,
+      "免密支付状态查询接口"
+    ],
+    "pdd.logistics.onlinedelivery.predict.price": [
+      65,
+      "查询快递公司预估金额"
+    ],
+    "pdd.logistics.onlinedelivery.receipt.cancel": [
+      65,
+      "取消寄件接口"
+    ],
+    "pdd.logistics.onlinedelivery.receipt.create": [
+      65,
+      "商家寄件寄件单下单接口"
+    ],
+    "pdd.logistics.onlinedelivery.receipt.detail": [
+      65,
+      "寄件单详情接口"
+    ],
+    "pdd.logistics.onlinedelivery.receipt.list": [
+      65,
+      "查询已寄件寄件单列表"
+    ],
+    "pdd.logistics.onlinedelivery.receipt.not.pay.list": [
+      65,
+      "查询待支付寄件单列表"
+    ],
+    "pdd.logistics.onlinedelivery.receipt.trigger.pay": [
+      65,
+      "商家主动支付接口"
+    ],
+    "pdd.logistics.onlinedelivery.send.address.query": [
+      65,
+      "获取商家发货地址信息"
+    ],
+    "pdd.logistics.onlinedelivery.subsiby.appeal.result": [
+      65,
+      "商家寄件补贴活动账单申诉结果推送"
+    ],
+    "pdd.logistics.onlinedelivery.subsiby.shipbill.send": [
+      65,
+      "商家寄件补贴活动快递公司账单下发接口"
+    ],
+    "pdd.logistics.onlinedelivery.subsiby.weight.appeal": [
+      65,
+      "商家寄件补贴活动重量申诉接口"
+    ],
+    "pdd.logistics.ordertrace.get": [
+      3,
+      "轨迹查询接口"
+    ],
+    "pdd.mall.cps.protocol.status.query": [
+      18,
+      "查询店铺是否签署多多进宝协议接口"
+    ],
+    "pdd.mall.info.bonded.warehouse.get": [
+      48,
+      "保税仓信息查询接口"
+    ],
+    "pdd.mall.info.get": [
+      18,
+      "店铺信息接口"
+    ],
+    "pdd.mall.info.group.add.store.post": [
+      46,
+      "门店组添加门店"
+    ],
+    "pdd.mall.info.group.list.store.get": [
+      46,
+      "查询门店组下门店"
+    ],
+    "pdd.mall.info.group.query.post": [
+      46,
+      "查询店铺下门店组列表"
+    ],
+    "pdd.mall.info.group.remove.store.get": [
+      46,
+      "门店组删除门店"
+    ],
+    "pdd.mall.info.store.create.post.nopoi": [
+      46,
+      "开放平台无PoiId创建门店"
+    ],
+    "pdd.mall.info.store.get": [
+      46,
+      "开放平台查询门店信息"
+    ],
+    "pdd.mall.info.store.update.post.nopoi": [
+      46,
+      "开放平台无PoiId编辑门店"
+    ],
+    "pdd.mall.notification.type.show.check": [
+      18,
+      "判断是否对商家展示某个通知"
+    ],
+    "pdd.mille.query.buy.order.split.bill.amount": [
+      1,
+      "查询采购单预计分账金额"
+    ],
+    "pdd.nextone.logistics.warehouse.update": [
+      2,
+      "退货入库"
+    ],
+    "pdd.one.express.cost.template": [
+      5,
+      "按id获取商品运费模版接口"
+    ],
+    "pdd.open.decrypt.batch": [
+      20,
+      "批量数据解密接口"
+    ],
+    "pdd.open.decrypt.mask.batch": [
+      20,
+      "批量数据解密脱敏接口"
+    ],
+    "pdd.open.kms.encrypt.batch": [
+      20,
+      "批量加密"
+    ],
+    "pdd.open.msg.send.result.receive": [
+      26,
+      "短信回执"
+    ],
+    "pdd.open.msg.service.send.express.msg": [
+      26,
+      "根据运单号发短信"
+    ],
+    "pdd.open.virtual.number.check": [
+      20,
+      "虚拟号查询接口"
+    ],
+    "pdd.order.account.attachment.upload": [
+      1,
+      "政府补贴订单台账附件上传接口"
+    ],
+    "pdd.order.basic.list.get": [
+      1,
+      "订单基础信息列表查询接口（根据成交时间）"
+    ],
+    "pdd.order.information.get": [
+      1,
+      "订单详情"
+    ],
+    "pdd.order.list.get": [
+      1,
+      "订单列表查询接口（根据成交时间）"
+    ],
+    "pdd.order.merge.ship.order.group": [
+      1,
+      "合并发货订单分组"
+    ],
+    "pdd.order.note.update": [
+      1,
+      "编辑商家订单备注"
+    ],
+    "pdd.order.number.list.increment.get": [
+      1,
+      "订单增量接口"
+    ],
+    "pdd.order.promise.info.get": [
+      1,
+      "查询订单承诺信息"
+    ],
+    "pdd.order.promotion.get": [
+      1,
+      "获取订单优惠明细数据"
+    ],
+    "pdd.order.review.info": [
+      1,
+      "订单审核信息查询接口"
+    ],
+    "pdd.order.search.order": [
+      1,
+      "订单检索接口"
+    ],
+    "pdd.order.service.benefit.update": [
+      1,
+      "服务权益单更新接口"
+    ],
+    "pdd.order.specific.order.information.get": [
+      1,
+      "特定类型订单查询接口"
+    ],
+    "pdd.order.status.get": [
+      1,
+      "订单状态"
+    ],
+    "pdd.order.submall.information.get": [
+      1,
+      "以旧换新国补订单详情分店铺查询接口"
+    ],
+    "pdd.order.submall.list.get": [
+      1,
+      "以旧换新国补订单列表分店铺查询接口（根据成交时间）"
+    ],
+    "pdd.order.tradein.info": [
+      1,
+      "订单政府补贴信息查询接口"
+    ],
+    "pdd.order.tradein.post.sn": [
+      1,
+      "上传国补订单的sn码"
+    ],
+    "pdd.order.update.address": [
+      1,
+      "修改订单收件地址接口"
+    ],
+    "pdd.order.upload.delivery.feature": [
+      1,
+      "订单发货内容信息上传"
+    ],
+    "pdd.order.upload.extra.logistics": [
+      1,
+      "订单额外运单信息上传"
+    ],
+    "pdd.order.upload.relation.logistics": [
+      1,
+      "订单关联运单信息上传"
+    ],
+    "pdd.order.virtual.information.get": [
+      1,
+      "虚拟业务信息查询接口"
+    ],
+    "pdd.oversea.clearance.get": [
+      48,
+      "获取多多国际清关材料"
+    ],
+    "pdd.oversea.declaration.fail.notify": [
+      48,
+      "同步海淘订单申报失败情况"
+    ],
+    "pdd.pmc.accrue.query": [
+      22,
+      "消息队列积压数量查询"
+    ],
+    "pdd.pmc.user.cancel": [
+      22,
+      "取消用户的消息服务"
+    ],
+    "pdd.pmc.user.get": [
+      22,
+      "获取用户已开通消息"
+    ],
+    "pdd.pmc.user.permit": [
+      22,
+      "为已授权的用户开通消息服务"
+    ],
+    "pdd.pop.auth.token.create": [
+      20,
+      "获取Access Token"
+    ],
+    "pdd.pop.mall.bind.relation.report": [
+      20,
+      "店铺关联关系上报"
+    ],
+    "pdd.pop.mall.bind.ticket.get": [
+      20,
+      "获取店铺关联ticket"
+    ],
+    "pdd.pop.mall.bind.token.get": [
+      20,
+      "获取被关联店铺Access Token"
+    ],
+    "pdd.promotion.goods.coupon.list.get": [
+      15,
+      "商品优惠券批次列表查询"
+    ],
+    "pdd.promotion.limited.activity.cancel": [
+      15,
+      "限时限量购活动结束接口"
+    ],
+    "pdd.promotion.limited.activity.create": [
+      15,
+      "限时限量购活动创建接口"
+    ],
+    "pdd.promotion.limited.discount.list.get": [
+      15,
+      "限时限量购活动列表查询"
+    ],
+    "pdd.promotion.limited.qualified.goods.get": [
+      15,
+      "限时限量购可选商品查询接口"
+    ],
+    "pdd.promotion.limited.qualified.sku.get": [
+      15,
+      "限时限量购可选sku查询接口"
+    ],
+    "pdd.promotion.merchant.coupon.list.get": [
+      15,
+      "店铺优惠券批次列表接口"
+    ],
+    "pdd.qrpay.payee.register": [
+      46,
+      "交易二维码-参数注册接口"
+    ],
+    "pdd.rdc.pddgenius.sendgoods.cancel": [
+      2,
+      "取消发货"
+    ],
+    "pdd.refund.address.list.get": [
+      2,
+      "获取商家退货地址库"
+    ],
+    "pdd.refund.agree": [
+      2,
+      "同意退款"
+    ],
+    "pdd.refund.exchange.shipping": [
+      2,
+      "商家换货发货"
+    ],
+    "pdd.refund.images.get": [
+      2,
+      "用户申请售后时提交的图片凭证"
+    ],
+    "pdd.refund.information.get": [
+      2,
+      "售后单详情接口"
+    ],
+    "pdd.refund.list.increment.get": [
+      2,
+      "售后列表接口"
+    ],
+    "pdd.refund.returngoods.agree": [
+      2,
+      "商家售后同意退货"
+    ],
+    "pdd.refund.status.check": [
+      2,
+      "售后校验接口"
+    ],
+    "pdd.reserved.medicine.logistics.upload": [
+      16,
+      "预留药物流信息上传"
+    ],
+    "pdd.service.aftersales.appoint.notify": [
+      49,
+      "售后服务预约通知接口"
+    ],
+    "pdd.servicemarket.contract.search": [
+      30,
+      "服务市场订单履约查询"
+    ],
+    "pdd.servicemarket.settlementbill.get": [
+      30,
+      "月结算账单导出"
+    ],
+    "pdd.servicemarket.tradelist.get": [
+      30,
+      "交易明细单导出"
+    ],
+    "pdd.sim.auth.id.sync": [
+      4,
+      "号卡直连同步认证Id"
+    ],
+    "pdd.sim.direct.order.push": [
+      4,
+      "号卡直连订单推送"
+    ],
+    "pdd.sim.process.result.notify": [
+      4,
+      "号卡直连处理结果异步通知"
+    ],
+    "pdd.sim.serial.no.validate": [
+      4,
+      "验证号卡流水号"
+    ],
+    "pdd.sms.detailbill.push": [
+      32,
+      "短信明细回执"
+    ],
+    "pdd.stock.goods.id.to.sku.query": [
+      21,
+      "根据商品id查询sku信息"
+    ],
+    "pdd.stock.ware.create": [
+      21,
+      "创建货品"
+    ],
+    "pdd.stock.ware.delete": [
+      21,
+      "删除货品"
+    ],
+    "pdd.stock.ware.detail.query": [
+      21,
+      "查询货品详情"
+    ],
+    "pdd.stock.ware.info.list": [
+      21,
+      "货品列表的查询接口"
+    ],
+    "pdd.stock.ware.list": [
+      21,
+      "查询货品列表"
+    ],
+    "pdd.stock.ware.move": [
+      21,
+      "家电分仓库存-库存信息调整"
+    ],
+    "pdd.stock.ware.sku.update": [
+      21,
+      "货品关联sku"
+    ],
+    "pdd.stock.ware.update": [
+      21,
+      "编辑货品"
+    ],
+    "pdd.stock.ware.warehouse.query": [
+      21,
+      "货品仓库库存信息查询"
+    ],
+    "pdd.survey.query.special.survey": [
+      1,
+      "根据订单号查询调查问卷和答案"
+    ],
+    "pdd.tail.express.sync.jt": [
+      3,
+      "物流信息同步"
+    ],
+    "pdd.tail.rural.express.trace.sync": [
+      3,
+      "末端进村物流轨迹同步"
+    ],
+    "pdd.ticket.areacode.get": [
+      49,
+      "旅游门票区域编码查询"
+    ],
+    "pdd.ticket.goods.query": [
+      49,
+      "门票商品查询接口"
+    ],
+    "pdd.ticket.goods.upload": [
+      49,
+      "门票商品新建及更新接口"
+    ],
+    "pdd.ticket.order.create.notifycation": [
+      49,
+      "旅游门票订单创建异步回调接口"
+    ],
+    "pdd.ticket.order.refund.notifycation": [
+      49,
+      "旅游门票订单售后结果回调"
+    ],
+    "pdd.ticket.scenic.get": [
+      49,
+      "旅游门票拼多多景区编码查询"
+    ],
+    "pdd.ticket.sku.rule.add": [
+      49,
+      "旅游门票商品履约规则新增"
+    ],
+    "pdd.ticket.sku.rule.edit": [
+      49,
+      "旅游门票商品履约规则修改"
+    ],
+    "pdd.ticket.sku.rule.get": [
+      49,
+      "旅游门票商品履约生效规则查询"
+    ],
+    "pdd.ticket.verification.notifycation": [
+      49,
+      "旅游门票订单核销通知接口"
+    ],
+    "pdd.time.get": [
+      20,
+      "获取拼多多系统时间"
+    ],
+    "pdd.trace.source.query.goods.info": [
+      18,
+      "根据溯源码ID获取溯源商品信息"
+    ],
+    "pdd.trace.source.upload.code.info": [
+      18,
+      "溯源服务商上传溯源码信息"
+    ],
+    "pdd.trace.source.upload.plan.info": [
+      18,
+      "溯源服务商上传正品溯源粘贴计划"
+    ],
+    "pdd.vas.order.search": [
+      30,
+      "线上服务市场订单查询接口"
+    ],
+    "pdd.virtual.game.server.query": [
+      4,
+      "虚拟游戏类区服列表接口"
+    ],
+    "pdd.virtual.mobile.charge.notify": [
+      4,
+      "虚拟类目发货通知接口"
+    ],
+    "pdd.vivodeskwindow.queryresources": [
+      62,
+      "vivo视界资源下发"
+    ],
+    "pdd.voucher.appointment.info.send": [
+      16,
+      "卡券预约提货接口"
+    ],
+    "pdd.voucher.ota.card.prepare.verification": [
+      16,
+      "平台卡密核销验券"
+    ],
+    "pdd.voucher.ota.card.verification": [
+      16,
+      "卡券（电子）核销接口（平台生成卡密）"
+    ],
+    "pdd.voucher.physical.goods.send": [
+      16,
+      "卡券发货（实物）接口"
+    ],
+    "pdd.voucher.realtime.verify.sync": [
+      16,
+      "卡券API核销券码"
+    ],
+    "pdd.voucher.virtual.card.batch.add": [
+      16,
+      "批量添加卡券"
+    ],
+    "pdd.voucher.virtual.card.verification": [
+      16,
+      "卡券（电子）核销接口"
+    ],
+    "pdd.voucher.voucher.complain": [
+      16,
+      "卡券投诉接口"
+    ],
+    "pdd.voucher.voucher.info.send": [
+      16,
+      "卡券信息发送接口"
+    ],
+    "pdd.warranty.orders.increment.get": [
+      4,
+      "查询服务保障订单"
+    ],
+    "pdd.waybill.cancel": [
+      23,
+      "商家取消获取的电子面单号"
+    ],
+    "pdd.waybill.get": [
+      23,
+      "电子面单云打印接口"
+    ],
+    "pdd.waybill.query.by.waybillcode": [
+      23,
+      "通过面单号查询面单信息"
+    ],
+    "pdd.waybill.search": [
+      23,
+      "查询面单服务订购及面单使用情况"
+    ],
+    "pdd.waybill.update": [
+      23,
+      "电子面单云打印更新接口"
+    ]
+  },
+  "categories": {
+    "1": "Order",
+    "12": "Ddk",
+    "13": "DdkTools",
+    "15": "Marketing",
+    "16": "Voucher",
+    "17": "Invoice",
+    "18": "Shop",
+    "2": "AfterSales",
+    "20": "Tools",
+    "21": "Warehouse",
+    "22": "Message",
+    "23": "ElectronicWaybill",
+    "24": "Finance",
+    "26": "Sms",
+    "3": "Logistics",
+    "30": "ServiceMarket",
+    "32": "SmsProvider",
+    "4": "Virtual",
+    "43": "WaybillPrinting",
+    "46": "Store",
+    "48": "International",
+    "49": "Travel",
+    "5": "Goods",
+    "57": "WeMedia",
+    "62": "VideoRecommendation",
+    "64": "ArkDataTransfer",
+    "65": "MerchantShipping"
+  },
+  "required": {
+    "pdd.erp.order.sync": [
+      "order_sn",
+      "order_state",
+      "waybill_no",
+      "logistics_id"
+    ]
+  }
+}
