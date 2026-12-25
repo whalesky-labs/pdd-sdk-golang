@@ -1,0 +1,3004 @@
+{
+  "apis": {
+    "pdd.cloud.print": {
+      "category": 23,
+      "name": "云打印",
+      "updated": 1701332520000
+    },
+    "pdd.cloud.print.task.query": {
+      "category": 23,
+      "name": "云打印任务查询",
+      "updated": 1698667466000
+    },
+    "pdd.cloud.print.verify.code": {
+      "category": 23,
+      "name": "云打印验证码",
+      "updated": 1701332520000
+    },
+    "pdd.cloud.printer.bind": {
+      "category": 23,
+      "name": "云打印机绑定",
+      "updated": 1702438830000
+    },
+    "pdd.cloud.printer.setting": {
+      "category": 23,
+      "name": "云打印机设置",
+      "updated": 1684638976000
+    },
+    "pdd.cloud.printer.status.query": {
+      "category": 23,
+      "name": "云打印机状态查询",
+      "updated": 1671528074000
+    },
+    "pdd.cloudprint.code.get": {
+      "category": 3,
+      "name": "厂商获取验证码",
+      "updated": 1797236654000
+    },
+    "pdd.cloudprint.customares.get": {
+      "category": 23,
+      "name": "获取商家的自定义区模板信息",
+      "updated": 1675567187000
+    },
+    "pdd.cloudprint.stdtemplates.get": {
+      "category": 23,
+      "name": "获取所有标准电子面单模板",
+      "updated": 1619594690000
+    },
+    "pdd.conso.trck.relation.sync": {
+      "category": 20,
+      "name": "偏远集运运单号关系同步接口",
+      "updated": 1721133584000
+    },
+    "pdd.conso.waybill.intercept.apply": {
+      "category": 3,
+      "name": "偏远集运快递拦截请求下发",
+      "updated": 1729137076000
+    },
+    "pdd.cross.cabinet.recycle.order": {
+      "category": 3,
+      "name": "快递柜包裹回收订单",
+      "updated": 1753254240000
+    },
+    "pdd.cross.pack.store.operate.notification": {
+      "category": 3,
+      "name": "港澳便利店站点包裹操作通知接口",
+      "updated": 1762757164000
+    },
+    "pdd.cross.tail.multi.site.sync": {
+      "category": 3,
+      "name": "跨境供应商将自提点信息同步给 PDD",
+      "updated": 1794387884000
+    },
+    "pdd.customs.send.goods.record": {
+      "category": 48,
+      "name": "海淘服务商上传商品备案信息",
+      "updated": 1657612659000
+    },
+    "pdd.ddk.all.order.list.increment.get": {
+      "category": 13,
+      "name": "查询所有授权的多多客订单",
+      "updated": 1778158611000
+    },
+    "pdd.ddk.cashgift.create": {
+      "category": 12,
+      "name": "创建多多礼金",
+      "updated": 1740657151000
+    },
+    "pdd.ddk.cashgift.data.query": {
+      "category": 12,
+      "name": "查询多多礼金效果数据",
+      "updated": 1740657151000
+    },
+    "pdd.ddk.cashgift.status.update": {
+      "category": 12,
+      "name": "多多礼金状态更新",
+      "updated": 1617171716000
+    },
+    "pdd.ddk.cms.prom.url.generate": {
+      "category": 12,
+      "name": "生成商城-频道推广链接",
+      "updated": 1782394472000
+    },
+    "pdd.ddk.goods.detail": {
+      "category": 12,
+      "name": "多多进宝商品详情查询",
+      "updated": 1796872048000
+    },
+    "pdd.ddk.goods.pid.generate": {
+      "category": 12,
+      "name": "创建多多进宝推广位",
+      "updated": 1605496524000
+    },
+    "pdd.ddk.goods.pid.query": {
+      "category": 12,
+      "name": "查询已经生成的推广位信息",
+      "updated": 1617348281000
+    },
+    "pdd.ddk.goods.promotion.right.auth": {
+      "category": 12,
+      "name": "多多进宝信息流渠道备案授权素材上传接口",
+      "updated": 1665199409000
+    },
+    "pdd.ddk.goods.promotion.url.generate": {
+      "category": 12,
+      "name": "多多进宝推广链接生成",
+      "updated": 1784273742000
+    },
+    "pdd.ddk.goods.recommend.get": {
+      "category": 12,
+      "name": "多多进宝商品推荐API",
+      "updated": 1780985844000
+    },
+    "pdd.ddk.goods.search": {
+      "category": 12,
+      "name": "多多进宝商品查询",
+      "updated": 1780985844000
+    },
+    "pdd.ddk.goods.zs.unit.url.gen": {
+      "category": 12,
+      "name": "多多进宝转链接口",
+      "updated": 1726285132000
+    },
+    "pdd.ddk.member.authority.query": {
+      "category": 12,
+      "name": "查询是否绑定备案",
+      "updated": 1623762901000
+    },
+    "pdd.ddk.oauth.cashgift.create": {
+      "category": 13,
+      "name": "创建多多礼金",
+      "updated": 1740657151000
+    },
+    "pdd.ddk.oauth.cashgift.status.update": {
+      "category": 13,
+      "name": "多多礼金状态更新",
+      "updated": 1617171716000
+    },
+    "pdd.ddk.oauth.cms.prom.url.generate": {
+      "category": 13,
+      "name": "生成商城推广链接接口",
+      "updated": 1657609530000
+    },
+    "pdd.ddk.oauth.goods.detail": {
+      "category": 13,
+      "name": "多多进宝商品详情查询",
+      "updated": 1780985844000
+    },
+    "pdd.ddk.oauth.goods.pid.generate": {
+      "category": 13,
+      "name": "多多进宝推广位创建接口",
+      "updated": 1618239286000
+    },
+    "pdd.ddk.oauth.goods.pid.query": {
+      "category": 13,
+      "name": "多多客已生成推广位信息查询",
+      "updated": 1621922685000
+    },
+    "pdd.ddk.oauth.goods.prom.url.generate": {
+      "category": 13,
+      "name": "生成多多进宝推广链接",
+      "updated": 1761724776000
+    },
+    "pdd.ddk.oauth.goods.recommend.get": {
+      "category": 13,
+      "name": "运营频道商品查询API",
+      "updated": 1780985844000
+    },
+    "pdd.ddk.oauth.goods.search": {
+      "category": 13,
+      "name": "多多进宝商品查询",
+      "updated": 1780985844000
+    },
+    "pdd.ddk.oauth.goods.zs.unit.url.gen": {
+      "category": 13,
+      "name": "多多进宝转链接口",
+      "updated": 1726285132000
+    },
+    "pdd.ddk.oauth.member.authority.query": {
+      "category": 13,
+      "name": "查询是否绑定备案",
+      "updated": 1597395442000
+    },
+    "pdd.ddk.oauth.order.detail.get": {
+      "category": 13,
+      "name": "获取订单详情",
+      "updated": 1778158611000
+    },
+    "pdd.ddk.oauth.order.list.increment.get": {
+      "category": 13,
+      "name": "按照更新时间段增量同步推广订单信息",
+      "updated": 1770606171000
+    },
+    "pdd.ddk.oauth.pid.mediaid.bind": {
+      "category": 13,
+      "name": "批量绑定推广位的媒体id",
+      "updated": 1617348281000
+    },
+    "pdd.ddk.oauth.resource.url.gen": {
+      "category": 13,
+      "name": "拼多多主站频道推广接口",
+      "updated": 1648126759000
+    },
+    "pdd.ddk.oauth.rp.prom.url.generate": {
+      "category": 13,
+      "name": "生成营销工具推广链接",
+      "updated": 1770606171000
+    },
+    "pdd.ddk.oauth.weapp.qrcode.url.gen": {
+      "category": 13,
+      "name": "多多客工具生成单品推广小程序二维码",
+      "updated": 1651147326000
+    },
+    "pdd.ddk.order.detail.get": {
+      "category": 12,
+      "name": "查询订单详情",
+      "updated": 1779176247000
+    },
+    "pdd.ddk.order.list.increment.get": {
+      "category": 12,
+      "name": "最后更新时间段增量同步推广订单信息",
+      "updated": 1779176247000
+    },
+    "pdd.ddk.order.list.range.get": {
+      "category": 12,
+      "name": "用时间段查询推广订单接口",
+      "updated": 1770606171000
+    },
+    "pdd.ddk.pid.mediaid.bind": {
+      "category": 12,
+      "name": "批量绑定推广位的媒体id",
+      "updated": 1617348281000
+    },
+    "pdd.ddk.promotion.goods.query": {
+      "category": 12,
+      "name": "多多进宝信息流投放商品报备进度查询",
+      "updated": 1690981374000
+    },
+    "pdd.ddk.report.img.upload": {
+      "category": 12,
+      "name": "多多客信息流投放备案图片上传接口",
+      "updated": 1664421183000
+    },
+    "pdd.ddk.report.video.upload": {
+      "category": 12,
+      "name": "多多客信息流投放备案视频上传接口",
+      "updated": 1664421183000
+    },
+    "pdd.ddk.report.video.upload.part": {
+      "category": 12,
+      "name": "多多客信息流投放备案视频上传分片上传接口",
+      "updated": 1664421183000
+    },
+    "pdd.ddk.report.video.upload.part.complete": {
+      "category": 12,
+      "name": "多多客信息流投放备案视频上传分片完成接口",
+      "updated": 1664421183000
+    },
+    "pdd.ddk.report.video.upload.part.init": {
+      "category": 12,
+      "name": "多多客信息流投放备案视频上传分片初始化接口",
+      "updated": 1664421183000
+    },
+    "pdd.ddk.resource.url.gen": {
+      "category": 12,
+      "name": "生成多多进宝频道推广",
+      "updated": 1782394472000
+    },
+    "pdd.ddk.rp.prom.url.generate": {
+      "category": 12,
+      "name": "生成营销工具推广链接",
+      "updated": 1785760931000
+    },
+    "pdd.ddk.statistics.data.query": {
+      "category": 12,
+      "name": "多多进宝数据统计查询接口",
+      "updated": 1639451209000
+    },
+    "pdd.ddk.tmc.activity.list": {
+      "category": 12,
+      "name": "千万神券活动数据列表",
+      "updated": 1657605878000
+    },
+    "pdd.ddk.url.short.parse": {
+      "category": 12,
+      "name": "多多进宝推广短链解析",
+      "updated": 1781164282000
+    },
+    "pdd.ddk.weapp.qrcode.url.gen": {
+      "category": 12,
+      "name": "多多客生成单品推广小程序二维码url",
+      "updated": 1616071760000
+    },
+    "pdd.delete.draft.commit": {
+      "category": 5,
+      "name": "删除草稿接口",
+      "updated": 1640505045000
+    },
+    "pdd.delete.goods.commit": {
+      "category": 5,
+      "name": "删除商品接口",
+      "updated": 1540297392000
+    },
+    "pdd.delivery.receipt.image.upload": {
+      "category": 3,
+      "name": "发货底单图片上传",
+      "updated": 1756360058000
+    },
+    "pdd.einvoice.info.query": {
+      "category": 17,
+      "name": "自动开票发票查询",
+      "updated": 1789009143000
+    },
+    "pdd.erp.order.list.get": {
+      "category": 64,
+      "name": "订单列表查询接口",
+      "updated": 1765357818000
+    },
+    "pdd.erp.order.sync": {
+      "category": 1,
+      "name": "erp打单信息同步",
+      "updated": 1774426988000
+    },
+    "pdd.erp.oub.list.get": {
+      "category": 64,
+      "name": "出库单列表查询接口",
+      "updated": 1765357818000
+    },
+    "pdd.erp.refund.list.get": {
+      "category": 64,
+      "name": "售后列表查询接口",
+      "updated": 1765357818000
+    },
+    "pdd.express.add.depot": {
+      "category": 21,
+      "name": "增加仓库",
+      "updated": 1540907168000
+    },
+    "pdd.express.change.depot.info": {
+      "category": 21,
+      "name": "修改仓库信息",
+      "updated": 1540299541000
+    },
+    "pdd.express.depot.info.get": {
+      "category": 21,
+      "name": "仓库详细信息",
+      "updated": 1618326294000
+    },
+    "pdd.express.depot.list.get": {
+      "category": 21,
+      "name": "仓库列表",
+      "updated": 1540471107000
+    },
+    "pdd.express.search.depot": {
+      "category": 21,
+      "name": "根据仓库名称和仓库编码查询仓库",
+      "updated": 1540383555000
+    },
+    "pdd.fds.order.get": {
+      "category": 43,
+      "name": "订单详情",
+      "updated": 1698249778000
+    },
+    "pdd.fds.order.list.get": {
+      "category": 43,
+      "name": "根据更新时间查询订单列表",
+      "updated": 1698249778000
+    },
+    "pdd.fds.role.get": {
+      "category": 43,
+      "name": "查询店铺身份",
+      "updated": 1597561764000
+    },
+    "pdd.fds.waybill.cancel": {
+      "category": 43,
+      "name": "电子面单取消回传",
+      "updated": 1597561764000
+    },
+    "pdd.fds.waybill.get": {
+      "category": 43,
+      "name": "电子面单取号",
+      "updated": 1597561764000
+    },
+    "pdd.fds.waybill.return": {
+      "category": 43,
+      "name": "电子面单回传",
+      "updated": 1597561764000
+    },
+    "pdd.fds.waybill.return.slave": {
+      "category": 43,
+      "name": "电子面单回传额外运单号",
+      "updated": 1635078371000
+    },
+    "pdd.finance.balance.daily.bill.url.get": {
+      "category": 24,
+      "name": "商家货款日账单下载链接查询接口",
+      "updated": 1630986461000
+    },
+    "pdd.goods.add": {
+      "category": 5,
+      "name": "商品新增接口",
+      "updated": 1792488403000
+    },
+    "pdd.goods.authorization.cats": {
+      "category": 5,
+      "name": "获取当前授权商家可发布的商品类目信息",
+      "updated": 1591177638000
+    },
+    "pdd.goods.cat.rule.get": {
+      "category": 5,
+      "name": "类目商品发布规则查询接口",
+      "updated": 1795054240000
+    },
+    "pdd.goods.cat.template.get": {
+      "category": 5,
+      "name": "获取商品类目属性(已废弃)",
+      "updated": 1618326294000
+    },
+    "pdd.goods.cats.get": {
+      "category": 5,
+      "name": "商品标准类目接口",
+      "updated": 1618326294000
+    },
+    "pdd.goods.certificate.create": {
+      "category": 5,
+      "name": "商品资质新增接口",
+      "updated": 1795700310000
+    },
+    "pdd.goods.certificate.delete": {
+      "category": 5,
+      "name": "商品资质删除接口",
+      "updated": 1790606925000
+    },
+    "pdd.goods.certificate.edit": {
+      "category": 5,
+      "name": "商品资质编辑接口",
+      "updated": 1795700310000
+    },
+    "pdd.goods.certificate.image.upload": {
+      "category": 5,
+      "name": "商品资质图片接口",
+      "updated": 1794141928000
+    },
+    "pdd.goods.certificate.query": {
+      "category": 5,
+      "name": "商品资质分页查询接口",
+      "updated": 1795700310000
+    },
+    "pdd.goods.child.sku.edit": {
+      "category": 5,
+      "name": "日历库存子SKU新增及编辑接口",
+      "updated": 1734576169000
+    },
+    "pdd.goods.commit.detail.get": {
+      "category": 5,
+      "name": "获取商品提交的商品详情",
+      "updated": 1792488373000
+    },
+    "pdd.goods.commit.list.get": {
+      "category": 5,
+      "name": "草稿列表接口",
+      "updated": 1747384947000
+    },
+    "pdd.goods.commit.status.get": {
+      "category": 5,
+      "name": "草稿状态查询接口",
+      "updated": 1618239286000
+    },
+    "pdd.goods.country.get": {
+      "category": 5,
+      "name": "商品地区/国家接口",
+      "updated": 1629202993000
+    },
+    "pdd.goods.cps.mall.unit.change": {
+      "category": 5,
+      "name": "修改全店推广API",
+      "updated": 1618239286000
+    },
+    "pdd.goods.cps.mall.unit.query": {
+      "category": 5,
+      "name": "查询全店推广API",
+      "updated": 1618239286000
+    },
+    "pdd.goods.cps.unit.change": {
+      "category": 5,
+      "name": "修改商品推广API",
+      "updated": 1620356840000
+    },
+    "pdd.goods.cps.unit.create": {
+      "category": 5,
+      "name": "设置单品推广API",
+      "updated": 1620356840000
+    },
+    "pdd.goods.cps.unit.delete": {
+      "category": 5,
+      "name": "删除单品计划接口",
+      "updated": 1618239286000
+    },
+    "pdd.goods.cps.unit.query": {
+      "category": 5,
+      "name": "查询商品推广API",
+      "updated": 1618326294000
+    },
+    "pdd.goods.detail.get": {
+      "category": 5,
+      "name": "商品明细",
+      "updated": 1797857845000
+    },
+    "pdd.goods.edit.goods.commit": {
+      "category": 5,
+      "name": "新增或编辑草稿接口",
+      "updated": 1792488347000
+    },
+    "pdd.goods.file.info.get": {
+      "category": 5,
+      "name": "文件详情查询",
+      "updated": 1623812773000
+    },
+    "pdd.goods.filespace.image.upload": {
+      "category": 5,
+      "name": "图片上传到图片空间",
+      "updated": 1585038651000
+    },
+    "pdd.goods.get.relation": {
+      "category": 5,
+      "name": "商品映射查询接口",
+      "updated": 1662036578000
+    },
+    "pdd.goods.image.upload": {
+      "category": 5,
+      "name": "商品图片上传接口",
+      "updated": 1540365891000
+    },
+    "pdd.goods.img.upload": {
+      "category": 5,
+      "name": "商品图片上传接口",
+      "updated": 1602839036000
+    },
+    "pdd.goods.information.get": {
+      "category": 5,
+      "name": "商品详情接口",
+      "updated": 1559448360000
+    },
+    "pdd.goods.information.update": {
+      "category": 5,
+      "name": "商品编辑",
+      "updated": 1792488393000
+    },
+    "pdd.goods.latest.commit.status.get": {
+      "category": 5,
+      "name": "批量goodsId查询最新的审核状态",
+      "updated": 1648190379000
+    },
+    "pdd.goods.list.get": {
+      "category": 5,
+      "name": "商品列表接口",
+      "updated": 1657803040000
+    },
+    "pdd.goods.logistics.ser.template.detail": {
+      "category": 5,
+      "name": "商品送装服务模版详情",
+      "updated": 1626751184000
+    },
+    "pdd.goods.logistics.ser.template.list": {
+      "category": 5,
+      "name": "商品送装服务模版列表",
+      "updated": 1626751184000
+    },
+    "pdd.goods.logistics.template.create": {
+      "category": 5,
+      "name": "创建商品物流模版",
+      "updated": 1629169193000
+    },
+    "pdd.goods.logistics.template.get": {
+      "category": 5,
+      "name": "商品运费模版接口",
+      "updated": 1642509560000
+    },
+    "pdd.goods.material.create": {
+      "category": 5,
+      "name": "商品素材创建接口",
+      "updated": 1586174904000
+    },
+    "pdd.goods.material.delete": {
+      "category": 5,
+      "name": "商品素材删除接口",
+      "updated": 1586174892000
+    },
+    "pdd.goods.material.query": {
+      "category": 5,
+      "name": "商品素材列表查询",
+      "updated": 1586174881000
+    },
+    "pdd.goods.opt.get": {
+      "category": 5,
+      "name": "查询商品标签列表",
+      "updated": 1618326294000
+    },
+    "pdd.goods.outer.cat.mapping.get": {
+      "category": 5,
+      "name": "类目预测接口",
+      "updated": 1685350854000
+    },
+    "pdd.goods.price.check": {
+      "category": 5,
+      "name": "商品价格核实",
+      "updated": 1618198780000
+    },
+    "pdd.goods.quantity.update": {
+      "category": 5,
+      "name": "商品库存更新接口",
+      "updated": 1774331704000
+    },
+    "pdd.goods.sale.status.set": {
+      "category": 5,
+      "name": "商品上架状态设置",
+      "updated": 1540322181000
+    },
+    "pdd.goods.sizespec.class.get": {
+      "category": 5,
+      "name": "尺码表分类查询",
+      "updated": 1583291580000
+    },
+    "pdd.goods.sizespec.meta.get": {
+      "category": 5,
+      "name": "尺码组和尺码参数查询",
+      "updated": 1583306304000
+    },
+    "pdd.goods.sizespec.templates.get": {
+      "category": 5,
+      "name": "自定义尺码表模版列表",
+      "updated": 1583306274000
+    },
+    "pdd.goods.sku.price.update": {
+      "category": 5,
+      "name": "修改商品sku价格",
+      "updated": 1734922484000
+    },
+    "pdd.goods.skus.get": {
+      "category": 5,
+      "name": "根据skuId查询sku详情",
+      "updated": 1657803040000
+    },
+    "pdd.goods.sn.img.upload": {
+      "category": 5,
+      "name": "商品sn/imei图片上传",
+      "updated": 1752225663000
+    },
+    "pdd.goods.spec.get": {
+      "category": 5,
+      "name": "商品属性类目接口",
+      "updated": 1540365634000
+    },
+    "pdd.goods.spec.id.get": {
+      "category": 5,
+      "name": "生成商家自定义的规格",
+      "updated": 1540365738000
+    },
+    "pdd.goods.spu.get": {
+      "category": 5,
+      "name": "标品详情接口",
+      "updated": 1601215962000
+    },
+    "pdd.goods.spu.search": {
+      "category": 5,
+      "name": "标品搜索接口",
+      "updated": 1639884170000
+    },
+    "pdd.goods.submit.goods.commit": {
+      "category": 5,
+      "name": "编辑并提交草稿接口",
+      "updated": 1792488362000
+    },
+    "pdd.goods.template.property.value.search": {
+      "category": 5,
+      "name": "模板属性值搜索接口",
+      "updated": 1614672517000
+    },
+    "pdd.goods.video.upload": {
+      "category": 5,
+      "name": "商品视频上传接口",
+      "updated": 1557237468000
+    },
+    "pdd.goods.video.upload.part": {
+      "category": 5,
+      "name": "商品视频上传分片上传接口",
+      "updated": 1790575987000
+    },
+    "pdd.goods.video.upload.part.complete": {
+      "category": 5,
+      "name": "商品视频上传分片完成接口",
+      "updated": 1790575987000
+    },
+    "pdd.goods.video.upload.part.init": {
+      "category": 5,
+      "name": "商品视频上传分片初始化接口",
+      "updated": 1790575987000
+    },
+    "pdd.gooods.sku.measurement.list": {
+      "category": 5,
+      "name": "商品sku计量单位枚举",
+      "updated": 1626751184000
+    },
+    "pdd.invoice.application.query": {
+      "category": 17,
+      "name": "开票申请单查询",
+      "updated": 1770732799000
+    },
+    "pdd.invoice.detail.invalid": {
+      "category": 17,
+      "name": "订单发票冲红",
+      "updated": 1770732799000
+    },
+    "pdd.invoice.detail.upload": {
+      "category": 17,
+      "name": "开票结果回传",
+      "updated": 1765978433000
+    },
+    "pdd.live.img.mall.upload": {
+      "category": 57,
+      "name": "多多视频商家上传图片接口",
+      "updated": 1722415454000
+    },
+    "pdd.live.video.mall.create": {
+      "category": 57,
+      "name": "多多视频商家发布视频",
+      "updated": 1749384111000
+    },
+    "pdd.live.video.mall.querymallvideoauditstatus": {
+      "category": 57,
+      "name": "查询商家视频的审核状态",
+      "updated": 1728895565000
+    },
+    "pdd.live.video.mall.upload.part": {
+      "category": 57,
+      "name": "多多视频商家上传视频分片上传接口",
+      "updated": 1722415454000
+    },
+    "pdd.live.video.mall.upload.part.complete": {
+      "category": 57,
+      "name": "多多视频商家上传视频分片完成接口",
+      "updated": 1722415454000
+    },
+    "pdd.live.video.mall.upload.part.init": {
+      "category": 57,
+      "name": "多多视频商家上传视频分片初始化接口",
+      "updated": 1722415454000
+    },
+    "pdd.logistics.address.get": {
+      "category": 3,
+      "name": "获取拼多多标准地址库",
+      "updated": 1618326294000
+    },
+    "pdd.logistics.available.company.recommend": {
+      "category": 3,
+      "name": "获取可发货快递接口",
+      "updated": 1642928442000
+    },
+    "pdd.logistics.companies.get": {
+      "category": 3,
+      "name": "快递公司查看接口",
+      "updated": 1562037482000
+    },
+    "pdd.logistics.isv.trace.notify.sub": {
+      "category": 3,
+      "name": "ISV物流轨迹推送消息订阅接口",
+      "updated": 1594303100000
+    },
+    "pdd.logistics.online.send": {
+      "category": 3,
+      "name": "订单发货通知接口",
+      "updated": 1774331813000
+    },
+    "pdd.logistics.onlinedelivery.courier.query": {
+      "category": 65,
+      "name": "查询可选快递公司",
+      "updated": 1761720197000
+    },
+    "pdd.logistics.onlinedelivery.payment.status": {
+      "category": 65,
+      "name": "免密支付状态查询接口",
+      "updated": 1761720197000
+    },
+    "pdd.logistics.onlinedelivery.predict.price": {
+      "category": 65,
+      "name": "查询快递公司预估金额",
+      "updated": 1797771407000
+    },
+    "pdd.logistics.onlinedelivery.receipt.cancel": {
+      "category": 65,
+      "name": "取消寄件接口",
+      "updated": 1765768092000
+    },
+    "pdd.logistics.onlinedelivery.receipt.cancel.apply": {
+      "category": 65,
+      "name": "寄件单取消申请接口",
+      "updated": 1798171809000
+    },
+    "pdd.logistics.onlinedelivery.receipt.cancel.audit": {
+      "category": 65,
+      "name": "寄件单取消审核接口",
+      "updated": 1787122464000
+    },
+    "pdd.logistics.onlinedelivery.receipt.create": {
+      "category": 65,
+      "name": "商家寄件寄件单下单接口",
+      "updated": 1797771407000
+    },
+    "pdd.logistics.onlinedelivery.receipt.detail": {
+      "category": 65,
+      "name": "寄件单详情接口",
+      "updated": 1795057740000
+    },
+    "pdd.logistics.onlinedelivery.receipt.list": {
+      "category": 65,
+      "name": "查询已寄件寄件单列表",
+      "updated": 1795057740000
+    },
+    "pdd.logistics.onlinedelivery.receipt.not.pay.list": {
+      "category": 65,
+      "name": "查询待支付寄件单列表",
+      "updated": 1761837677000
+    },
+    "pdd.logistics.onlinedelivery.receipt.trigger.pay": {
+      "category": 65,
+      "name": "商家主动支付接口",
+      "updated": 1761720197000
+    },
+    "pdd.logistics.onlinedelivery.send.address.query": {
+      "category": 65,
+      "name": "获取商家发货地址信息",
+      "updated": 1761720197000
+    },
+    "pdd.logistics.onlinedelivery.subsiby.appeal.result": {
+      "category": 65,
+      "name": "商家寄件补贴活动账单申诉结果推送",
+      "updated": 1765699083000
+    },
+    "pdd.logistics.onlinedelivery.subsiby.shipbill.send": {
+      "category": 65,
+      "name": "商家寄件补贴活动快递公司账单下发接口",
+      "updated": 1765699083000
+    },
+    "pdd.logistics.onlinedelivery.subsiby.weight.appeal": {
+      "category": 65,
+      "name": "商家寄件补贴活动重量申诉接口",
+      "updated": 1784702978000
+    },
+    "pdd.logistics.ordertrace.get": {
+      "category": 3,
+      "name": "轨迹查询接口",
+      "updated": 1618239286000
+    },
+    "pdd.logistics.promised.cloud.warehouse.assess": {
+      "category": 3,
+      "name": "承诺达-云仓考核",
+      "updated": 1793482876000
+    },
+    "pdd.mall.cps.protocol.status.query": {
+      "category": 18,
+      "name": "查询店铺是否签署多多进宝协议接口",
+      "updated": 1618239286000
+    },
+    "pdd.mall.info.bonded.warehouse.get": {
+      "category": 48,
+      "name": "保税仓信息查询接口",
+      "updated": 1555594240000
+    },
+    "pdd.mall.info.get": {
+      "category": 18,
+      "name": "店铺信息接口",
+      "updated": 1616473119000
+    },
+    "pdd.mall.info.group.add.store.post": {
+      "category": 46,
+      "name": "门店组添加门店",
+      "updated": 1571317540000
+    },
+    "pdd.mall.info.group.list.store.get": {
+      "category": 46,
+      "name": "查询门店组下门店",
+      "updated": 1571317468000
+    },
+    "pdd.mall.info.group.query.post": {
+      "category": 46,
+      "name": "查询店铺下门店组列表",
+      "updated": 1650899725000
+    },
+    "pdd.mall.info.group.remove.store.get": {
+      "category": 46,
+      "name": "门店组删除门店",
+      "updated": 1571317633000
+    },
+    "pdd.mall.info.store.create.post.nopoi": {
+      "category": 46,
+      "name": "开放平台无PoiId创建门店",
+      "updated": 1658472950000
+    },
+    "pdd.mall.info.store.get": {
+      "category": 46,
+      "name": "开放平台查询门店信息",
+      "updated": 1578279944000
+    },
+    "pdd.mall.info.store.update.post.nopoi": {
+      "category": 46,
+      "name": "开放平台无PoiId编辑门店",
+      "updated": 1584330477000
+    },
+    "pdd.mall.notification.type.show.check": {
+      "category": 18,
+      "name": "判断是否对商家展示某个通知",
+      "updated": 1655174777000
+    },
+    "pdd.mille.query.buy.order.split.bill.amount": {
+      "category": 1,
+      "name": "查询采购单预计分账金额",
+      "updated": 1759893459000
+    },
+    "pdd.nextone.logistics.warehouse.update": {
+      "category": 2,
+      "name": "退货入库",
+      "updated": 1612407633000
+    },
+    "pdd.one.express.cost.template": {
+      "category": 5,
+      "name": "按id获取商品运费模版接口",
+      "updated": 1545119638000
+    },
+    "pdd.open.decrypt.batch": {
+      "category": 20,
+      "name": "批量数据解密接口",
+      "updated": 1653895127000
+    },
+    "pdd.open.decrypt.mask.batch": {
+      "category": 20,
+      "name": "批量数据解密脱敏接口",
+      "updated": 1599637712000
+    },
+    "pdd.open.kms.encrypt.batch": {
+      "category": 20,
+      "name": "批量加密",
+      "updated": 1599634959000
+    },
+    "pdd.open.msg.send.result.receive": {
+      "category": 26,
+      "name": "短信回执",
+      "updated": 1777532410000
+    },
+    "pdd.open.msg.service.send.express.msg": {
+      "category": 26,
+      "name": "根据运单号发短信",
+      "updated": 1780908746000
+    },
+    "pdd.open.virtual.number.check": {
+      "category": 20,
+      "name": "虚拟号查询接口",
+      "updated": 1639980847000
+    },
+    "pdd.order.account.attachment.upload": {
+      "category": 1,
+      "name": "政府补贴订单台账附件上传接口",
+      "updated": 1785400565000
+    },
+    "pdd.order.basic.list.get": {
+      "category": 1,
+      "name": "订单基础信息列表查询接口（根据成交时间）",
+      "updated": 1594728075000
+    },
+    "pdd.order.information.get": {
+      "category": 1,
+      "name": "订单详情",
+      "updated": 1788351512000
+    },
+    "pdd.order.list.get": {
+      "category": 1,
+      "name": "订单列表查询接口（根据成交时间）",
+      "updated": 1788351512000
+    },
+    "pdd.order.merge.ship.order.group": {
+      "category": 1,
+      "name": "合并发货订单分组",
+      "updated": 1705823292000
+    },
+    "pdd.order.note.update": {
+      "category": 1,
+      "name": "编辑商家订单备注",
+      "updated": 1618326279000
+    },
+    "pdd.order.number.list.increment.get": {
+      "category": 1,
+      "name": "订单增量接口",
+      "updated": 1788351512000
+    },
+    "pdd.order.promise.info.get": {
+      "category": 1,
+      "name": "查询订单承诺信息",
+      "updated": 1603787267000
+    },
+    "pdd.order.promotion.get": {
+      "category": 1,
+      "name": "获取订单优惠明细数据",
+      "updated": 1721618591000
+    },
+    "pdd.order.review.info": {
+      "category": 1,
+      "name": "订单审核信息查询接口",
+      "updated": 1741943325000
+    },
+    "pdd.order.search.order": {
+      "category": 1,
+      "name": "订单检索接口",
+      "updated": 1780563127000
+    },
+    "pdd.order.service.benefit.update": {
+      "category": 1,
+      "name": "服务权益单更新接口",
+      "updated": 1732072507000
+    },
+    "pdd.order.specific.order.information.get": {
+      "category": 1,
+      "name": "特定类型订单查询接口",
+      "updated": 1797745797000
+    },
+    "pdd.order.status.get": {
+      "category": 1,
+      "name": "订单状态",
+      "updated": 1624864141000
+    },
+    "pdd.order.submall.information.get": {
+      "category": 1,
+      "name": "以旧换新国补订单详情分店铺查询接口",
+      "updated": 1776778970000
+    },
+    "pdd.order.submall.list.get": {
+      "category": 1,
+      "name": "以旧换新国补订单列表分店铺查询接口（根据成交时间）",
+      "updated": 1776778977000
+    },
+    "pdd.order.tradein.info": {
+      "category": 1,
+      "name": "订单政府补贴信息查询接口",
+      "updated": 1793080223000
+    },
+    "pdd.order.tradein.post.sn": {
+      "category": 1,
+      "name": "上传国补订单的sn码",
+      "updated": 1748424487000
+    },
+    "pdd.order.update.address": {
+      "category": 1,
+      "name": "修改订单收件地址接口",
+      "updated": 1783581962000
+    },
+    "pdd.order.upload.delivery.feature": {
+      "category": 1,
+      "name": "订单发货内容信息上传",
+      "updated": 1789461518000
+    },
+    "pdd.order.upload.delivery.iden.info": {
+      "category": 1,
+      "name": "订单识别码信息",
+      "updated": 1787843879000
+    },
+    "pdd.order.upload.extra.logistics": {
+      "category": 1,
+      "name": "订单额外运单信息上传",
+      "updated": 1648016971000
+    },
+    "pdd.order.upload.relation.logistics": {
+      "category": 1,
+      "name": "订单关联运单信息上传",
+      "updated": 1639481859000
+    },
+    "pdd.order.virtual.information.get": {
+      "category": 1,
+      "name": "虚拟业务信息查询接口",
+      "updated": 1761639682000
+    },
+    "pdd.oversea.clearance.get": {
+      "category": 48,
+      "name": "获取多多国际清关材料",
+      "updated": 1747558023000
+    },
+    "pdd.oversea.declaration.fail.notify": {
+      "category": 48,
+      "name": "同步海淘订单申报失败情况",
+      "updated": 1762351563000
+    },
+    "pdd.pmc.accrue.query": {
+      "category": 22,
+      "name": "消息队列积压数量查询",
+      "updated": 1603199561000
+    },
+    "pdd.pmc.user.cancel": {
+      "category": 22,
+      "name": "取消用户的消息服务",
+      "updated": 1618239286000
+    },
+    "pdd.pmc.user.get": {
+      "category": 22,
+      "name": "获取用户已开通消息",
+      "updated": 1618239286000
+    },
+    "pdd.pmc.user.permit": {
+      "category": 22,
+      "name": "为已授权的用户开通消息服务",
+      "updated": 1618239286000
+    },
+    "pdd.pop.auth.token.create": {
+      "category": 20,
+      "name": "获取Access Token",
+      "updated": 1592752846000
+    },
+    "pdd.pop.mall.bind.relation.report": {
+      "category": 20,
+      "name": "店铺关联关系上报",
+      "updated": 1658146175000
+    },
+    "pdd.pop.mall.bind.ticket.get": {
+      "category": 20,
+      "name": "获取店铺关联ticket",
+      "updated": 1657184486000
+    },
+    "pdd.pop.mall.bind.token.get": {
+      "category": 20,
+      "name": "获取被关联店铺Access Token",
+      "updated": 1657184486000
+    },
+    "pdd.promotion.goods.coupon.list.get": {
+      "category": 15,
+      "name": "商品优惠券批次列表查询",
+      "updated": 1541143955000
+    },
+    "pdd.promotion.limited.activity.cancel": {
+      "category": 15,
+      "name": "限时限量购活动结束接口",
+      "updated": 1600343730000
+    },
+    "pdd.promotion.limited.activity.create": {
+      "category": 15,
+      "name": "限时限量购活动创建接口",
+      "updated": 1600343730000
+    },
+    "pdd.promotion.limited.discount.list.get": {
+      "category": 15,
+      "name": "限时限量购活动列表查询",
+      "updated": 1600343730000
+    },
+    "pdd.promotion.limited.qualified.goods.get": {
+      "category": 15,
+      "name": "限时限量购可选商品查询接口",
+      "updated": 1600343730000
+    },
+    "pdd.promotion.limited.qualified.sku.get": {
+      "category": 15,
+      "name": "限时限量购可选sku查询接口",
+      "updated": 1600343730000
+    },
+    "pdd.promotion.merchant.coupon.list.get": {
+      "category": 15,
+      "name": "店铺优惠券批次列表接口",
+      "updated": 1541063696000
+    },
+    "pdd.qrpay.payee.register": {
+      "category": 46,
+      "name": "交易二维码-参数注册接口",
+      "updated": 1571844591000
+    },
+    "pdd.rdc.pddgenius.sendgoods.cancel": {
+      "category": 2,
+      "name": "取消发货",
+      "updated": 1618239286000
+    },
+    "pdd.refund.address.list.get": {
+      "category": 2,
+      "name": "获取商家退货地址库",
+      "updated": 1618326294000
+    },
+    "pdd.refund.agree": {
+      "category": 2,
+      "name": "同意退款",
+      "updated": 1793772682000
+    },
+    "pdd.refund.exchange.shipping": {
+      "category": 2,
+      "name": "商家换货发货",
+      "updated": 1621762791000
+    },
+    "pdd.refund.images.get": {
+      "category": 2,
+      "name": "用户申请售后时提交的图片凭证",
+      "updated": 1760960823000
+    },
+    "pdd.refund.information.get": {
+      "category": 2,
+      "name": "售后单详情接口",
+      "updated": 1793772733000
+    },
+    "pdd.refund.list.increment.get": {
+      "category": 2,
+      "name": "售后列表接口",
+      "updated": 1793772744000
+    },
+    "pdd.refund.returngoods.agree": {
+      "category": 2,
+      "name": "商家售后同意退货",
+      "updated": 1793772674000
+    },
+    "pdd.refund.status.check": {
+      "category": 2,
+      "name": "售后校验接口",
+      "updated": 1541573481000
+    },
+    "pdd.reserved.medicine.logistics.upload": {
+      "category": 16,
+      "name": "预留药物流信息上传",
+      "updated": 1785313325000
+    },
+    "pdd.service.aftersales.appoint.notify": {
+      "category": 49,
+      "name": "售后服务预约通知接口",
+      "updated": 1797424620000
+    },
+    "pdd.service.ticket.contact.virtual.number.get": {
+      "category": 4,
+      "name": "查询服务工单联系电话虚拟号接口",
+      "updated": 1791460353000
+    },
+    "pdd.service.ticket.express.callback": {
+      "category": 4,
+      "name": "服务工单物流信息同步接口",
+      "updated": 1791460353000
+    },
+    "pdd.service.ticket.express.return.get": {
+      "category": 4,
+      "name": "服务工单寄回信息查询接口",
+      "updated": 1792046597000
+    },
+    "pdd.service.ticket.inspect.callback": {
+      "category": 4,
+      "name": "服务工单质检结果回传接口",
+      "updated": 1791460353000
+    },
+    "pdd.service.ticket.operation.change": {
+      "category": 4,
+      "name": "服务方式变更接口",
+      "updated": 1791460353000
+    },
+    "pdd.service.ticket.result.callback": {
+      "category": 4,
+      "name": "服务结果回传接口",
+      "updated": 1791460353000
+    },
+    "pdd.service.ticket.review.callback": {
+      "category": 4,
+      "name": "服务工单审核回传接口",
+      "updated": 1791460353000
+    },
+    "pdd.servicemarket.contract.search": {
+      "category": 30,
+      "name": "服务市场订单履约查询",
+      "updated": 1605786135000
+    },
+    "pdd.servicemarket.settlementbill.get": {
+      "category": 30,
+      "name": "月结算账单导出",
+      "updated": 1604989484000
+    },
+    "pdd.servicemarket.tradelist.get": {
+      "category": 30,
+      "name": "交易明细单导出",
+      "updated": 1769322260000
+    },
+    "pdd.sim.auth.id.sync": {
+      "category": 4,
+      "name": "号卡直连同步认证Id",
+      "updated": 1779679186000
+    },
+    "pdd.sim.direct.order.push": {
+      "category": 4,
+      "name": "号卡直连订单推送",
+      "updated": 1779679186000
+    },
+    "pdd.sim.process.result.notify": {
+      "category": 4,
+      "name": "号卡直连处理结果异步通知",
+      "updated": 1779679186000
+    },
+    "pdd.sim.serial.no.validate": {
+      "category": 4,
+      "name": "验证号卡流水号",
+      "updated": 1779679186000
+    },
+    "pdd.sms.detailbill.push": {
+      "category": 32,
+      "name": "短信明细回执",
+      "updated": 1621346453000
+    },
+    "pdd.stock.goods.id.to.sku.query": {
+      "category": 21,
+      "name": "根据商品id查询sku信息",
+      "updated": 1698203362000
+    },
+    "pdd.stock.ware.create": {
+      "category": 21,
+      "name": "创建货品",
+      "updated": 1540382904000
+    },
+    "pdd.stock.ware.delete": {
+      "category": 21,
+      "name": "删除货品",
+      "updated": 1698203391000
+    },
+    "pdd.stock.ware.detail.query": {
+      "category": 21,
+      "name": "查询货品详情",
+      "updated": 1698203319000
+    },
+    "pdd.stock.ware.info.list": {
+      "category": 21,
+      "name": "货品列表的查询接口",
+      "updated": 1561710799000
+    },
+    "pdd.stock.ware.list": {
+      "category": 21,
+      "name": "查询货品列表",
+      "updated": 1541573952000
+    },
+    "pdd.stock.ware.move": {
+      "category": 21,
+      "name": "家电分仓库存-库存信息调整",
+      "updated": 1540302563000
+    },
+    "pdd.stock.ware.sku.update": {
+      "category": 21,
+      "name": "货品关联sku",
+      "updated": 1540301280000
+    },
+    "pdd.stock.ware.update": {
+      "category": 21,
+      "name": "编辑货品",
+      "updated": 1540301199000
+    },
+    "pdd.stock.ware.warehouse.query": {
+      "category": 21,
+      "name": "货品仓库库存信息查询",
+      "updated": 1698118422000
+    },
+    "pdd.survey.query.special.survey": {
+      "category": 1,
+      "name": "根据订单号查询调查问卷和答案",
+      "updated": 1753365051000
+    },
+    "pdd.tail.express.sync.jt": {
+      "category": 3,
+      "name": "物流信息同步",
+      "updated": 1783057491000
+    },
+    "pdd.tail.express.trace.sync": {
+      "category": 3,
+      "name": "末端三段轨迹回传",
+      "updated": 1697187553000
+    },
+    "pdd.tail.rural.express.trace.sync": {
+      "category": 3,
+      "name": "末端进村物流轨迹同步",
+      "updated": 1785036077000
+    },
+    "pdd.ticket.areacode.get": {
+      "category": 49,
+      "name": "旅游门票区域编码查询",
+      "updated": 1596448916000
+    },
+    "pdd.ticket.goods.query": {
+      "category": 49,
+      "name": "门票商品查询接口",
+      "updated": 1635948397000
+    },
+    "pdd.ticket.goods.upload": {
+      "category": 49,
+      "name": "门票商品新建及更新接口",
+      "updated": 1634278220000
+    },
+    "pdd.ticket.order.create.notifycation": {
+      "category": 49,
+      "name": "旅游门票订单创建异步回调接口",
+      "updated": 1597236473000
+    },
+    "pdd.ticket.order.refund.notifycation": {
+      "category": 49,
+      "name": "旅游门票订单售后结果回调",
+      "updated": 1597237738000
+    },
+    "pdd.ticket.scenic.get": {
+      "category": 49,
+      "name": "旅游门票拼多多景区编码查询",
+      "updated": 1614928449000
+    },
+    "pdd.ticket.sku.rule.add": {
+      "category": 49,
+      "name": "旅游门票商品履约规则新增",
+      "updated": 1596448916000
+    },
+    "pdd.ticket.sku.rule.edit": {
+      "category": 49,
+      "name": "旅游门票商品履约规则修改",
+      "updated": 1596448916000
+    },
+    "pdd.ticket.sku.rule.get": {
+      "category": 49,
+      "name": "旅游门票商品履约生效规则查询",
+      "updated": 1596448916000
+    },
+    "pdd.ticket.verification.notifycation": {
+      "category": 49,
+      "name": "旅游门票订单核销通知接口",
+      "updated": 1596448916000
+    },
+    "pdd.time.get": {
+      "category": 20,
+      "name": "获取拼多多系统时间",
+      "updated": 1634203521000
+    },
+    "pdd.trace.source.query.goods.info": {
+      "category": 18,
+      "name": "根据溯源码ID获取溯源商品信息",
+      "updated": 1615369029000
+    },
+    "pdd.trace.source.upload.code.info": {
+      "category": 18,
+      "name": "溯源服务商上传溯源码信息",
+      "updated": 1615369029000
+    },
+    "pdd.trace.source.upload.plan.info": {
+      "category": 18,
+      "name": "溯源服务商上传正品溯源粘贴计划",
+      "updated": 1615369029000
+    },
+    "pdd.vas.order.search": {
+      "category": 30,
+      "name": "线上服务市场订单查询接口",
+      "updated": 1617591665000
+    },
+    "pdd.virtual.game.server.query": {
+      "category": 4,
+      "name": "虚拟游戏类区服列表接口",
+      "updated": 1618239286000
+    },
+    "pdd.virtual.mobile.charge.notify": {
+      "category": 4,
+      "name": "虚拟类目发货通知接口",
+      "updated": 1648004977000
+    },
+    "pdd.vivodeskwindow.queryresources": {
+      "category": 62,
+      "name": "vivo视界资源下发",
+      "updated": 1742131728000
+    },
+    "pdd.voucher.appointment.info.send": {
+      "category": 16,
+      "name": "卡券预约提货接口",
+      "updated": 1540314804000
+    },
+    "pdd.voucher.ota.card.prepare.verification": {
+      "category": 16,
+      "name": "平台卡密核销验券",
+      "updated": 1612074532000
+    },
+    "pdd.voucher.ota.card.verification": {
+      "category": 16,
+      "name": "卡券（电子）核销接口（平台生成卡密）",
+      "updated": 1786957661000
+    },
+    "pdd.voucher.physical.goods.send": {
+      "category": 16,
+      "name": "卡券发货（实物）接口",
+      "updated": 1541573232000
+    },
+    "pdd.voucher.realtime.verify.sync": {
+      "category": 16,
+      "name": "卡券API核销券码",
+      "updated": 1612095727000
+    },
+    "pdd.voucher.virtual.card.batch.add": {
+      "category": 16,
+      "name": "批量添加卡券",
+      "updated": 1608034497000
+    },
+    "pdd.voucher.virtual.card.verification": {
+      "category": 16,
+      "name": "卡券（电子）核销接口",
+      "updated": 1540885089000
+    },
+    "pdd.voucher.voucher.complain": {
+      "category": 16,
+      "name": "卡券投诉接口",
+      "updated": 1541572919000
+    },
+    "pdd.voucher.voucher.info.send": {
+      "category": 16,
+      "name": "卡券信息发送接口",
+      "updated": 1541573851000
+    },
+    "pdd.warranty.orders.increment.get": {
+      "category": 4,
+      "name": "查询服务保障订单",
+      "updated": 1790682673000
+    },
+    "pdd.waybill.cancel": {
+      "category": 23,
+      "name": "商家取消获取的电子面单号",
+      "updated": 1618239286000
+    },
+    "pdd.waybill.get": {
+      "category": 23,
+      "name": "电子面单云打印接口",
+      "updated": 1732502563000
+    },
+    "pdd.waybill.query.by.waybillcode": {
+      "category": 23,
+      "name": "通过面单号查询面单信息",
+      "updated": 1659364682000
+    },
+    "pdd.waybill.search": {
+      "category": 23,
+      "name": "查询面单服务订购及面单使用情况",
+      "updated": 1603201981000
+    },
+    "pdd.waybill.update": {
+      "category": 23,
+      "name": "电子面单云打印更新接口",
+      "updated": 1623310533000
+    }
+  },
+  "categories": {
+    "1": "订单API",
+    "12": "多多客API",
+    "13": "多多客工具API",
+    "15": "营销API",
+    "16": "卡券API",
+    "17": "发票服务API",
+    "18": "店铺API",
+    "2": "售后API",
+    "20": "工具API",
+    "21": "仓储API",
+    "22": "消息服务API",
+    "23": "电子面单API",
+    "24": "财务API",
+    "26": "短信服务API",
+    "3": "物流API",
+    "30": "服务市场API",
+    "32": "短信供应商API",
+    "4": "虚拟类目API",
+    "43": "电子面单代打API",
+    "46": "门店API",
+    "48": "多多国际API",
+    "49": "旅游门票API",
+    "5": "商品API",
+    "57": "自媒体API",
+    "62": "视频推荐API",
+    "64": "方舟数据传输API",
+    "65": "商家寄件API",
+    "66": "先鉴后发API"
+  },
+  "messageCategories": {
+    "1": "订单消息",
+    "10": "虚拟商品",
+    "2": "发票",
+    "4": "售后消息",
+    "5": "物流消息",
+    "6": "电子面单代打",
+    "7": "商品消息",
+    "8": "多多进宝订单消息",
+    "9": "电子面单"
+  },
+  "messages": {
+    "pdd_chat_OrderPromise": {
+      "category": 1,
+      "description": "订单服务承诺消息",
+      "fields": [
+        {
+          "id": 241,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 242,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 243,
+          "paramDesc": "服务承诺单号",
+          "paramName": "promise_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 244,
+          "paramDesc": "1-新增 2-修改 3-删除 1",
+          "paramName": "action",
+          "paramType": "INTEGER",
+          "parentId": 0
+        }
+      ],
+      "id": 22
+    },
+    "pdd_ddjb_TradeModified": {
+      "category": 8,
+      "description": "多多进宝订单状态变更",
+      "fields": [
+        {
+          "id": 360,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 361,
+          "paramDesc": "订单状态：0-已支付；1-已成团；2-确认收货；3-审核成功；4-审核失败（不可提现）；5-已经结算 ;10-已处罚",
+          "paramName": "status",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 362,
+          "paramDesc": "推广位ID",
+          "paramName": "pid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 363,
+          "paramDesc": "代理身份自定义参数",
+          "paramName": "custom_parameters",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 364,
+          "paramDesc": "最后更新时间",
+          "paramName": "modify_time",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 31
+    },
+    "pdd_fds_AllowOrder": {
+      "category": 6,
+      "description": "分配订单消息",
+      "fields": [
+        {
+          "id": 187,
+          "paramDesc": "厂家店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 188,
+          "paramDesc": "代打订单号",
+          "paramName": "order_mask_sn",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 189,
+          "paramDesc": "代打店铺id",
+          "paramName": "mall_mask_id",
+          "paramType": "STRING",
+          "parentId": 0
+        }
+      ],
+      "id": 19
+    },
+    "pdd_fds_CancelOrder": {
+      "category": 6,
+      "description": "取消分配订单消息",
+      "fields": [
+        {
+          "id": 184,
+          "paramDesc": "厂家店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 185,
+          "paramDesc": "代打订单号",
+          "paramName": "order_mask_sn",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 186,
+          "paramDesc": "代打店铺id",
+          "paramName": "mall_mask_id",
+          "paramType": "STRING",
+          "parentId": 0
+        }
+      ],
+      "id": 18
+    },
+    "pdd_fds_OrderStatusReturn": {
+      "category": 6,
+      "description": "代打订单状态回传消息",
+      "fields": [
+        {
+          "id": 245,
+          "paramDesc": "厂家店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 246,
+          "paramDesc": "代打订单号",
+          "paramName": "order_mask_sn",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 247,
+          "paramDesc": "代打店铺id",
+          "paramName": "mall_mask_id",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 248,
+          "paramDesc": "回传状态  0:取消回传 1:回传",
+          "paramName": "return_status",
+          "paramType": "INTEGER",
+          "parentId": 0
+        }
+      ],
+      "id": 21
+    },
+    "pdd_fds_Refund": {
+      "category": 6,
+      "description": "代打订单售后消息",
+      "fields": [
+        {
+          "id": 411,
+          "paramDesc": "厂家店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 412,
+          "paramDesc": "代打店铺id",
+          "paramName": "mall_mask_id",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 413,
+          "paramDesc": "代发订单号",
+          "paramName": "order_mask_sn",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 414,
+          "paramDesc": "售后状态",
+          "paramName": "after_sales_status",
+          "paramType": "INTEGER",
+          "parentId": 0
+        }
+      ],
+      "id": 35
+    },
+    "pdd_fds_Remark": {
+      "category": 6,
+      "description": "备注消息",
+      "fields": [
+        {
+          "id": 180,
+          "paramDesc": "厂家店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 181,
+          "paramDesc": "代打订单号",
+          "paramName": "order_mask_sn",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 182,
+          "paramDesc": "代打店铺id",
+          "paramName": "mall_mask_id",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 183,
+          "paramDesc": "卖家备注",
+          "paramName": "remark",
+          "paramType": "STRING",
+          "parentId": 0
+        }
+      ],
+      "id": 17
+    },
+    "pdd_fds_UpdateReceiver": {
+      "category": 6,
+      "description": "修改收件人信息消息",
+      "fields": [
+        {
+          "id": 177,
+          "paramDesc": "厂家店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 178,
+          "paramDesc": "代打订单号",
+          "paramName": "order_mask_sn",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 179,
+          "paramDesc": "代打店铺id",
+          "paramName": "mall_mask_id",
+          "paramType": "STRING",
+          "parentId": 0
+        }
+      ],
+      "id": 16
+    },
+    "pdd_fulfillment_TradeConfirmed": {
+      "category": 1,
+      "description": "跨境全托管发货单交易确认消息",
+      "fields": [
+        {
+          "id": 377,
+          "paramDesc": "发货单号",
+          "paramName": "fid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 378,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 33
+    },
+    "pdd_goods_GoodsAdd": {
+      "category": 7,
+      "description": "商品新建消息",
+      "fields": [
+        {
+          "id": 278,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 279,
+          "paramDesc": "商品id",
+          "paramName": "goods_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 280,
+          "paramDesc": "商品草稿id",
+          "paramName": "goods_commit_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 281,
+          "paramDesc": "新建成功时间",
+          "paramName": "add_time",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 29
+    },
+    "pdd_goods_GoodsCheckReject": {
+      "category": 7,
+      "description": "商品审核驳回消息",
+      "fields": [
+        {
+          "id": 260,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 261,
+          "paramDesc": "商品id",
+          "paramName": "goods_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 262,
+          "paramDesc": "商品草稿id",
+          "paramName": "goods_commit_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 263,
+          "paramDesc": "驳回原因",
+          "paramName": "reject_comment",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 264,
+          "paramDesc": "驳回时间",
+          "paramName": "reject_time",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 24
+    },
+    "pdd_goods_GoodsDelete": {
+      "category": 7,
+      "description": "商品删除消息",
+      "fields": [
+        {
+          "id": 268,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 269,
+          "paramDesc": "商品id",
+          "paramName": "goods_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 270,
+          "paramDesc": "删除时间",
+          "paramName": "delete_time",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 26
+    },
+    "pdd_goods_GoodsOffShelf": {
+      "category": 7,
+      "description": "商品下架消息",
+      "fields": [
+        {
+          "id": 265,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 266,
+          "paramDesc": "商品id",
+          "paramName": "goods_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 267,
+          "paramDesc": "下架时间",
+          "paramName": "offshelf_time",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 25
+    },
+    "pdd_goods_GoodsOnShelf": {
+      "category": 7,
+      "description": "商品上架消息",
+      "fields": [
+        {
+          "id": 271,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 272,
+          "paramDesc": "商品id",
+          "paramName": "goods_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 273,
+          "paramDesc": "上架时间",
+          "paramName": "onshelf_time",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 27
+    },
+    "pdd_goods_GoodsUpdate": {
+      "category": 7,
+      "description": "商品更新消息",
+      "fields": [
+        {
+          "id": 274,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 275,
+          "paramDesc": "商品id",
+          "paramName": "goods_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 276,
+          "paramDesc": "商品草稿id",
+          "paramName": "goods_commit_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 277,
+          "paramDesc": "更新成功时间",
+          "paramName": "update_time",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 28
+    },
+    "pdd_identification_code_status_notice": {
+      "category": 1,
+      "description": "识别码校验状态通知",
+      "fields": [
+        {
+          "id": 443,
+          "paramDesc": "识别码校验状态。1-当前上传的识别码的校验状态支持发货，2-当前上传的识别码校验失败。",
+          "paramName": "identification_status",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 444,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 445,
+          "paramDesc": "订单号",
+          "paramName": "order_sn",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 446,
+          "paramDesc": "商品id",
+          "paramName": "goods_id",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 39
+    },
+    "pdd_refund_RefundAgreeAgreement": {
+      "category": 4,
+      "description": "同意退款协议消息",
+      "fields": [
+        {
+          "id": 365,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 366,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 367,
+          "paramDesc": "售后单id",
+          "paramName": "refund_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 368,
+          "paramDesc": "售后类型: 1-仅退款；2-退货退款；3-换货；4-补寄；5-维修",
+          "paramName": "bill_type",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 369,
+          "paramDesc": "售后操作: 1400-商家同意退款;1401-平台同意退款;1402-系统同意退款（极速退款）;1403-商家逾期退款;1404-极速退款;1500-商家同意退货;1501-商家同意拒收退款;1502-平台同意退货;1503-系统同意退货（闪电退货，逾期）",
+          "paramName": "operation",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 370,
+          "paramDesc": "退款金额(单位:分)",
+          "paramName": "refund_fee",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 371,
+          "paramDesc": "更新时间",
+          "paramName": "modified",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 9
+    },
+    "pdd_refund_RefundBuyerModifyAgreement": {
+      "category": 4,
+      "description": "买家修改退款协议消息",
+      "fields": [
+        {
+          "id": 303,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 304,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 305,
+          "paramDesc": "售后单id",
+          "paramName": "refund_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 306,
+          "paramDesc": "售后类型: 1-仅退款；2-退货退款；3-换货；4-补寄；5-维修",
+          "paramName": "bill_type",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 307,
+          "paramDesc": "售后操作: 1100-消费者修改；1104-消费者重新申请；1105-平台客服修改",
+          "paramName": "operation",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 308,
+          "paramDesc": "退款金额(单位:分)",
+          "paramName": "refund_fee",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 309,
+          "paramDesc": "更新时间",
+          "paramName": "modified",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 11
+    },
+    "pdd_refund_RefundBuyerReturnGoods": {
+      "category": 4,
+      "description": "买家退货给卖家消息",
+      "fields": [
+        {
+          "id": 382,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 383,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 384,
+          "paramDesc": "售后单id",
+          "paramName": "refund_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 385,
+          "paramDesc": "售后类型: 1-仅退款；2-退货退款；3-换货；4-补寄；5-维修",
+          "paramName": "bill_type",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 386,
+          "paramDesc": "售后操作:1700-买家填写退货信息;1701-买家拒收;1111-用户修改退货单号;",
+          "paramName": "operation",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 387,
+          "paramDesc": "退款金额(单位:分)",
+          "paramName": "refund_fee",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 388,
+          "paramDesc": "更新时间",
+          "paramName": "modified",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 12
+    },
+    "pdd_refund_RefundClosed": {
+      "category": 4,
+      "description": "售后单关闭消息",
+      "fields": [
+        {
+          "id": 282,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 283,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 284,
+          "paramDesc": "售后单id",
+          "paramName": "refund_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 285,
+          "paramDesc": "售后类型: 1-仅退款；2-退货退款；3-换货；4-补寄；5-维修",
+          "paramName": "bill_type",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 286,
+          "paramDesc": "售后操作（operation）：用户撤销1300\t ；客服驳回1302 ；系统驳回1303\t ；退款成功1304；\t 维修完成1305；售后超过有效期，退款关闭1306；用户处理逾期，退款失败1307；用户发货逾期，退款失败1308；用户拒收逾期，退款失败1309；逾期未确认，维修成功1310；用户确认换货补寄完成1311；用户逾期关闭1312；用户逾期系统确认完成1313；平台撤销1314",
+          "paramName": "operation",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 287,
+          "paramDesc": "退款金额(单位:分)",
+          "paramName": "refund_fee",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 288,
+          "paramDesc": "更新时间",
+          "paramName": "modified",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 15
+    },
+    "pdd_refund_RefundCreateMessage": {
+      "category": 4,
+      "description": "发表退款留言消息",
+      "fields": [
+        {
+          "id": 317,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 318,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 319,
+          "paramDesc": "售后单id",
+          "paramName": "refund_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 320,
+          "paramDesc": "售后类型: 1-仅退款；2-退货退款；3-换货；4-补寄；5-维修",
+          "paramName": "bill_type",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 321,
+          "paramDesc": "售后操作（operation）：1101-消费者添加留言；1103-平台添加留言",
+          "paramName": "operation",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 322,
+          "paramDesc": "退款金额(单位:分)",
+          "paramName": "refund_fee",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 323,
+          "paramDesc": "更新时间",
+          "paramName": "modified",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 13
+    },
+    "pdd_refund_RefundCreated": {
+      "category": 4,
+      "description": "退款创建消息",
+      "fields": [
+        {
+          "id": 296,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 297,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 298,
+          "paramDesc": "售后单id",
+          "paramName": "refund_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 299,
+          "paramDesc": "售后类型: 1-仅退款；2-退货退款；3-换货；4-补寄；5-维修",
+          "paramName": "bill_type",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 300,
+          "paramDesc": "售后操作:1000-消费者申请；1001-平台客服新建；1002-平台客服开启；1003-系统创建",
+          "paramName": "operation",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 301,
+          "paramDesc": "退款金额(单位:分)",
+          "paramName": "refund_fee",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 302,
+          "paramDesc": "更新时间",
+          "paramName": "modified",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 10
+    },
+    "pdd_trade_BuyerMemoModified": {
+      "category": 1,
+      "description": "买家备注修改消息",
+      "fields": [
+        {
+          "id": 372,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 373,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 374,
+          "paramDesc": "买家留言",
+          "paramName": "buyer_memo",
+          "paramType": "STRING",
+          "parentId": 0
+        }
+      ],
+      "id": 32
+    },
+    "pdd_trade_QuestionnaireNotify": {
+      "category": 1,
+      "description": "订单问卷调查通知",
+      "fields": [
+        {
+          "id": 433,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 434,
+          "paramDesc": "店铺ID",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 435,
+          "paramDesc": "商品ID",
+          "paramName": "goods_id",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 38
+    },
+    "pdd_trade_TradeConfirmed": {
+      "category": 1,
+      "description": "交易确认消息",
+      "fields": [
+        {
+          "id": 258,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 259,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        }
+      ],
+      "id": 6
+    },
+    "pdd_trade_TradeLogisticsAddressChanged": {
+      "category": 1,
+      "description": "修改交易收货地址消息",
+      "fields": [
+        {
+          "id": 31,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 32,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        }
+      ],
+      "id": 3
+    },
+    "pdd_trade_TradeMemoModified": {
+      "category": 1,
+      "description": "交易备注修改消息",
+      "fields": [
+        {
+          "id": 56,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 57,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 58,
+          "paramDesc": "卖家留言",
+          "paramName": "seller_memo",
+          "paramType": "STRING",
+          "parentId": 0
+        }
+      ],
+      "id": 8
+    },
+    "pdd_trade_TradeRiskChanged": {
+      "category": 1,
+      "description": "订单审核状态变更",
+      "fields": [
+        {
+          "id": 429,
+          "paramDesc": "操作类型 1: 审核通过；2:进入审核",
+          "paramName": "operation_type",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 430,
+          "paramDesc": "操作时间戳，毫秒",
+          "paramName": "operation_time",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 431,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 432,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 30
+    },
+    "pdd_trade_TradeSellerShip": {
+      "category": 1,
+      "description": "卖家发货消息",
+      "fields": [
+        {
+          "id": 35,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 36,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        }
+      ],
+      "id": 5
+    },
+    "pdd_trade_TradeSuccess": {
+      "category": 1,
+      "description": "交易成功消息",
+      "fields": [
+        {
+          "id": 33,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 34,
+          "paramDesc": "订单号",
+          "paramName": "tid",
+          "paramType": "STRING",
+          "parentId": 0
+        }
+      ],
+      "id": 4
+    },
+    "pdd_trade_change_sku": {
+      "category": 1,
+      "description": "订单换SKU成功通知",
+      "fields": [
+        {
+          "id": 458,
+          "paramDesc": "订单号",
+          "paramName": "order_sn",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 459,
+          "paramDesc": "变更前SKU ID（改前skuid）",
+          "paramName": "old_sku_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 460,
+          "paramDesc": "变更后SKU ID（改后skuid）",
+          "paramName": "new_sku_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 461,
+          "paramDesc": "变更时间（秒级时间戳格式）",
+          "paramName": "updated_time",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 462,
+          "paramDesc": "店铺ID",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 40
+    },
+    "pdd_train_GrabTicketStatusNotify": {
+      "category": 10,
+      "description": "虚拟商品火车票抢票单状态变更消息",
+      "fields": [
+        {
+          "id": 421,
+          "paramDesc": "订单ID",
+          "paramName": "train_order_id",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 422,
+          "paramDesc": "渠道",
+          "paramName": "allow_channel",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 423,
+          "paramDesc": "事件时间",
+          "paramName": "event_time",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 424,
+          "paramDesc": "订单状态",
+          "paramName": "order_status",
+          "paramType": "INTEGER",
+          "parentId": 0
+        }
+      ],
+      "id": 37
+    },
+    "pdd_waybill_CloudPrintResult": {
+      "category": 9,
+      "description": "云打印结果",
+      "fields": [
+        {
+          "id": 405,
+          "paramDesc": "失败原因",
+          "paramName": "fail_reason",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 406,
+          "paramDesc": "成功数",
+          "paramName": "success_count",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 407,
+          "paramDesc": "打印状态，0-成功，1-失败",
+          "paramName": "status",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 408,
+          "paramDesc": "打印机id",
+          "paramName": "printer_id",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 409,
+          "paramDesc": "打印任务id",
+          "paramName": "print_task_id",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 410,
+          "paramDesc": "店铺id",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        }
+      ],
+      "id": 34
+    },
+    "trace_isv_NotifyByMall": {
+      "category": 5,
+      "description": "物流轨迹消息（按照商家维度）",
+      "fields": [
+        {
+          "id": 447,
+          "paramDesc": "快递公司ID",
+          "paramName": "shippingId",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 448,
+          "paramDesc": "运单号",
+          "paramName": "trackingNumber",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 449,
+          "paramDesc": "状态发生的时间",
+          "paramName": "status_time",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 450,
+          "paramDesc": "状态描述",
+          "paramName": "status_desc",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 451,
+          "paramDesc": "节点说明 ，指明当前节点揽收、派送，签收",
+          "paramName": "action",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 452,
+          "paramDesc": "节点说明 ，指明当前节点揽收、派送，签收",
+          "paramName": "node_description",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 453,
+          "paramDesc": "扫描时间",
+          "paramName": "time",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 454,
+          "paramDesc": "轨迹详细信息",
+          "paramName": "desc",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 455,
+          "paramDesc": "商户ID",
+          "paramName": "mall_id",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 456,
+          "paramDesc": "轨迹来源 1-平台发货，2-开平订阅",
+          "paramName": "source",
+          "paramType": "INTEGER",
+          "parentId": 0
+        },
+        {
+          "id": 457,
+          "paramDesc": "二级状态码",
+          "paramName": "sub_status",
+          "paramType": "STRING",
+          "parentId": 0
+        }
+      ],
+      "id": 20
+    },
+    "trace_isv_NotifyBySub": {
+      "category": 5,
+      "description": "物流轨迹消息(订阅推送)",
+      "fields": [
+        {
+          "id": 335,
+          "paramDesc": "快递公司ID",
+          "paramName": "shippingId",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 336,
+          "paramDesc": "运单号",
+          "paramName": "trackingNumber",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 337,
+          "paramDesc": "状态发生的时间",
+          "paramName": "status_time",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 338,
+          "paramDesc": "状态描述",
+          "paramName": "status_desc",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 339,
+          "paramDesc": "节点说明 ，指明当前节点揽收、派送，签收",
+          "paramName": "action",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 340,
+          "paramDesc": "节点说明 ，指明当前节点揽收、派送，签收",
+          "paramName": "node_description",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 341,
+          "paramDesc": "扫描时间",
+          "paramName": "time",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 342,
+          "paramDesc": "轨迹详细信息",
+          "paramName": "desc",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 343,
+          "paramDesc": "轨迹来源 1-平台发货，2-开平订阅",
+          "paramName": "source",
+          "paramType": "INTEGER",
+          "parentId": 0
+        }
+      ],
+      "id": 23
+    },
+    "trace_isv_notify": {
+      "category": 5,
+      "description": "物流轨迹",
+      "fields": [
+        {
+          "id": 228,
+          "paramDesc": "快递公司ID",
+          "paramName": "shippingId",
+          "paramType": "LONG",
+          "parentId": 0
+        },
+        {
+          "id": 229,
+          "paramDesc": "运单号",
+          "paramName": "trackingNumber",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 230,
+          "paramDesc": "状态发生的时间",
+          "paramName": "status_time",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 231,
+          "paramDesc": "状态描述",
+          "paramName": "status_desc",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 232,
+          "paramDesc": "节点说明 ，指明当前节点揽收、派送，签收",
+          "paramName": "action",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 233,
+          "paramDesc": "节点说明 ，指明当前节点揽收、派送，签收",
+          "paramName": "node_description",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 234,
+          "paramDesc": "扫描时间",
+          "paramName": "time",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 235,
+          "paramDesc": "轨迹详细信息",
+          "paramName": "desc",
+          "paramType": "STRING",
+          "parentId": 0
+        },
+        {
+          "id": 236,
+          "paramDesc": "轨迹来源 1-平台发货，2-开平订阅",
+          "paramName": "source",
+          "paramType": "INTEGER",
+          "parentId": 0
+        }
+      ],
+      "id": 14
+    }
+  }
+}
