@@ -1,0 +1,106 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+
+jobs:
+  version:
+    if: github.event.deleted == false
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate Go module version
+        shell: bash
+        run: |
+          # This module path supports v0 and v1. Go strips SemVer build metadata.
+          number='(0|[1-9][0-9]*)'
+          identifier="($number|[0-9]*[A-Za-z-][A-Za-z0-9-]*)"
+          version="^v[01][.]$number[.]$number(-$identifier([.]$identifier)*)?$"
+          if [[ ! "$GITHUB_REF_NAME" =~ $version ]]; then
+            echo '::error::Expected a canonical Go module tag such as v0.1.0 or v1.0.0-rc.1'
+            exit 1
+          fi
+
+  test:
+    needs: version
+    uses: ./.github/workflows/ci.yml
+
+  publish:
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          tag="$GITHUB_REF_NAME"
+          target=$(gh api "repos/$GITHUB_REPOSITORY/commits/refs/tags/$tag" --jq .sha)
+          if [[ "$target" != "$GITHUB_SHA" ]]; then
+            echo '::error::Tag no longer points to the tested commit'
+            exit 1
+          fi
+          if draft=$(gh release view "$tag" --json isDraft --jq .isDraft 2>/dev/null); then
+            if [[ "$draft" == true ]]; then
+              echo '::error::An unpublished draft already exists for this tag'
+              exit 1
+            fi
+            echo "Release $tag already exists"
+            exit 0
+          fi
+
+          notes="$RUNNER_TEMP/notes.md"
+          python3 scripts/release_changelog.py notes --tag "$tag" > "$notes"
+
+          flags=()
+          if [[ "$tag" == *-* ]]; then
+            flags+=(--prerelease)
+          fi
+          gh release create "$tag" --verify-tag --title "$tag" \
+            --notes-file "$notes" "${flags[@]}"
+
+  verify:
+    needs: publish
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - name: Install the published module in a fresh project
+        working-directory: ${{ runner.temp }}
+        env:
+          GOWORK: 'off'
+          GOPROXY: https://proxy.golang.org
+        shell: bash
+        run: |
+          module="github.com/$GITHUB_REPOSITORY"
+          go mod init example.com/check-release
+          for delay in 0 10 20 40 60; do
+            sleep "$delay"
+            if go get "$module@$GITHUB_REF_NAME"; then
+              break
+            fi
+          done
+          installed=$(go list -m -f '{{.Version}}' "$module")
+          test "$installed" = "$GITHUB_REF_NAME"
+          go build "$module"
+      - name: Check Go package documentation
+        shell: bash
+        run: |
+          url="https://pkg.go.dev/github.com/$GITHUB_REPOSITORY@$GITHUB_REF_NAME"
+          echo "[Go Reference]($url)" >> "$GITHUB_STEP_SUMMARY"
+          if ! curl --fail --silent --show-error --location --max-time 20 --retry 2 --retry-all-errors -o /dev/null "$url"; then
+            echo "::warning::Documentation not available yet at $url"
+          fi
