@@ -1,0 +1,6 @@
+The MIT license applies to original contributions to this project.
+
+Generated API schemas, descriptions, message types, and endpoint paths are
+derived from Pinduoduo Open Platform documentation, the official Java SDK
+(version recorded in internal/api/version_gen.go), and the whalesky-labs PHP SDK.
+Third-party material remains subject to the rights and terms of its owners.
